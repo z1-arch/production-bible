@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://production-bible.local/schemas/costume.schema.json",
+  "title": "服装/造型定义",
+  "description": "角色服装资产——每套服装独立定义，通过 costume_id 被角色和剧集引用",
+  "type": "object",
+
+  "properties": {
+    "asset_id": { "$ref": "common.schema.json#/definitions/assetId" },
+    "name": { "$ref": "common.schema.json#/definitions/localizedString" },
+    "version": { "$ref": "common.schema.json#/definitions/version" },
+
+    "character_id": {
+      "$ref": "common.schema.json#/definitions/assetId",
+      "description": "所属角色ID"
+    },
+
+    "category": {
+      "type": "string",
+      "enum": ["default", "casual", "formal", "combat", "cultivation", "ceremonial", "disguise", "flashback", "special"],
+      "description": "服装分类"
+    },
+
+    "season": {
+      "type": "string",
+      "enum": ["spring", "summer", "autumn", "winter", "all_season"]
+    },
+
+    "appearance": {
+      "type": "object",
+      "properties": {
+        "top": { "type": "string", "description": "上装描述" },
+        "bottom": { "type": "string", "description": "下装描述" },
+        "outerwear": { "type": "string", "description": "外套/披风" },
+        "footwear": { "type": "string" },
+        "accessories": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "item": { "type": "string" },
+              "prop_id": { "$ref": "common.schema.json#/definitions/assetId", "description": "关联道具ID" }
+            },
+            "required": ["item"]
+          }
+        },
+        "description": { "$ref": "common.schema.json#/definitions/localizedString", "description": "整体造型描述" }
+      },
+      "required": ["description"]
+    },
+
+    "materials": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "面料和材质：丝绸、棉麻、皮革、羊毛等"
+    },
+
+    "colors": {
+      "$ref": "common.schema.json#/definitions/colorPalette",
+      "description": "服装配色方案"
+    },
+
+    "style_influence": {
+      "type": "string",
+      "description": "风格参考：现代都市、传统汉服、中西结合、军装风等"
+    },
+
+    "prompts": {
+      "type": "object",
+      "properties": {
+        "positive": { "type": "string" },
+        "negative": { "type": "string" },
+        "detail_prompt": { "type": "string", "description": "特写/细节提示词" }
+      },
+      "required": ["positive", "negative"]
+    },
+
+    "reference_images": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "path": { "type": "string", "format": "uri-reference" },
+          "type": { "type": "string", "enum": ["front", "back", "side", "detail", "fabric_swatch", "reference"] }
+        },
+        "required": ["path", "type"]
+      }
+    },
+
+    "metadata": {
+      "type": "object",
+      "properties": {
+        "created_at": { "type": "string", "format": "date-time" },
+        "updated_at": { "type": "string", "format": "date-time" },
+        "status": { "type": "string", "enum": ["draft", "review", "approved", "archived"] }
+      }
+    }
+  },
+
+  "required": ["asset_id", "name", "version", "character_id", "category", "appearance", "prompts"],
+  "additionalProperties": false
+}

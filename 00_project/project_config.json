@@ -1,0 +1,51 @@
+{
+  "project_name": "重生魔都，我执掌龙脉",
+  "project_name_en": "Reborn in Magic City: I Control the Dragon Veins",
+  "project_id": "PROJ_DRAGON_VEINS",
+  "version": "1.0.0",
+
+  "genre": {
+    "primary": "都市奇幻",
+    "secondary": ["悬疑", "修真", "中式超自然"],
+    "tags": ["modern_urban_fantasy", "cultivation", "mystery", "chinese_supernatural", "ai_short_drama"]
+  },
+
+  "visual_style": "写实电影摄影",
+  "aspect_ratio": "21:9",
+  "resolution": "4K",
+  "frame_rate": 24,
+
+  "paths": {
+    "characters_dir": "01_characters",
+    "costumes_dir": "02_costumes",
+    "locations_dir": "03_locations",
+    "props_dir": "04_props",
+    "storyboard_dir": "05_storyboard",
+    "prompts_output_dir": "06_prompts",
+    "audio_dir": "07_audio",
+    "pipeline_dir": "08_pipeline",
+    "schemas_dir": "schemas",
+    "scripts_dir": "scripts",
+    "templates_dir": "templates",
+    "docs_dir": "docs",
+    "assets_dir": "assets",
+    "output_root": "output"
+  },
+
+  "seasons": [
+    {
+      "number": 1,
+      "episodes": 12,
+      "title_zh": "龙脉觉醒",
+      "title_en": "Dragon Vein Awakening",
+      "synopsis": "林风回到上海，发现龙脉之力，卷入隐藏在现代都市下的修真世界。"
+    }
+  ],
+
+  "metadata": {
+    "created_at": "2026-07-15T00:00:00+08:00",
+    "updated_at": "2026-07-15T00:00:00+08:00",
+    "author": "Production Bible System",
+    "status": "active"
+  }
+}

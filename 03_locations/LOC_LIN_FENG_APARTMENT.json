@@ -1,0 +1,92 @@
+{
+  "asset_id": "LOC_LIN_FENG_APARTMENT",
+  "name": {
+    "zh_CN": "林风的旧公寓",
+    "en_US": "Lin Feng's Old Apartment"
+  },
+  "version": "1.0.0",
+  "category": "indoor_modern",
+  "architecture": {
+    "style": "上海老式公房，1990年代建造，一室一厅",
+    "era": "1990年代建造，2020年代陈设",
+    "materials": ["白墙", "木地板", "瓷砖", "铝合金窗框"],
+    "scale": "intimate",
+    "description": {
+      "zh_CN": "位于上海老城区的一间小公寓，五楼，没有电梯。房间不大但格局方正。窗外是密集的居民楼群。五年未住人，覆盖着一层薄灰。家具简单：一张书桌靠窗、一个书架、一张单人床、一个衣柜。墙上贴着褪色的上海地图和几张照片。",
+      "en_US": "A small apartment in Shanghai's old town, 5th floor, no elevator. Compact but well-laid-out. Outside the window: dense residential buildings. Vacant for five years, covered in thin dust. Simple furniture: desk by window, bookshelf, single bed, wardrobe. Faded Shanghai map and photos on the wall."
+    },
+    "key_features": [
+      "靠窗的书桌（龙玉出现的位置）",
+      "褪色的上海地图（标记了多处地点）",
+      "五年前的旧照片",
+      "月光透过百叶窗在地面形成条纹光影",
+      "老式台灯（暖黄色光源）"
+    ]
+  },
+  "weather_presets": [
+    {
+      "preset_id": "night_interior",
+      "condition": "clear",
+      "prompt_modifier": "Moonlight streaming through venetian blinds creating striped shadows, dim interior with warm practical lamp light, dusty surfaces catching moonlight, intimate enclosed space",
+      "visual_effects": ["moonlight_stripes", "dust_motes_in_light", "warm_practical_glow"]
+    }
+  ],
+  "lighting_presets": [
+    {
+      "preset_id": "night_moonlight_main",
+      "time_of_day": "night",
+      "setup": {
+        "type": "practical",
+        "intensity": "low_key",
+        "color_temperature": 3200,
+        "direction": "back",
+        "hardness": "mixed"
+      },
+      "prompt_modifier": "Moonlight as key light from window, cool blue-white through blinds creating striped pattern, warm tungsten desk lamp as practical fill, deep shadows in corners, dust particles visible in light beams, intimate atmosphere"
+    }
+  ],
+  "mood_presets": [
+    {
+      "preset_id": "nostalgic_return",
+      "mood": {
+        "primary": "怀念与陌生",
+        "secondary": "压抑中的期待",
+        "intensity": 5,
+        "color_grade": {
+          "primary": "#1A202C",
+          "secondary": "#4A5568",
+          "accent": "#C9A96E",
+          "shadow": "#0D1117",
+          "highlight": "#E2E8F0"
+        }
+      },
+      "prompt_modifier": "Nostalgic yet alien, familiar room feels like a stranger's, dust of five years, moonlight cold and clinical, warm lamp light fighting the darkness, sense of something waiting"
+    }
+  ],
+  "camera_preferences": {
+    "preferred_shots": ["medium", "close_up", "extreme_close"],
+    "preferred_lenses": ["35mm", "50mm", "85mm", "105mm"],
+    "preferred_movements": ["steadicam", "static", "dolly_in"],
+    "notes": "小空间使用斯坦尼康跟随角色，特写镜头强调细节和孤独感。"
+  },
+  "soundscape": {
+    "ambient": ["老旧冰箱的嗡鸣", "窗外远处街道车流声", "钟表走动的滴答声", "楼上偶尔的脚步声", "管道中的水流声"],
+    "reverb": "small_room",
+    "audio_prompt": "Old Shanghai apartment interior at night, distant street traffic muffled through windows, old refrigerator humming, clock ticking softly, occasional footsteps from upstairs, water running in pipes, quiet and still but alive with small domestic sounds"
+  },
+  "prompts": {
+    "establishing_shot": "Wide interior shot of a small old Shanghai apartment at night, moonlight streaming through venetian blinds creating striped shadows across dusty wooden floor, simple furniture — desk by window, bookshelf, single bed — everything covered in thin layer of dust, untouched for years, faint warm light from a desk lamp, intimate and melancholic atmosphere",
+    "wide": "Wide shot showing the full apartment, desk by window with Shanghai map on wall above, moonlight stripes across floor, dusty surfaces, personal items frozen in time",
+    "medium": "Medium shot of desk area, old Shanghai map pinned to wall, dusty desk surface, desk lamp casting warm pool of light, window with blinds half-open showing night cityscape outside",
+    "close_up": "Close-up of dust-covered desk surface, five years of neglect, finger mark revealing clean wood beneath, moonlight and lamp light mixing on surface",
+    "detail": "Extreme close-up of dust layer on desk, individual dust particles visible in mixed light, texture of old wood grain beneath, shallow depth of field",
+    "negative": "modern luxury apartment, renovation, clean room, minimalist design, bright lighting, large windows, high ceiling, cyberpunk, sci-fi, anime, cartoon, illustration"
+  },
+  "reference_images": [],
+  "tags": ["上海", "老公房", "公寓", "室内", "林风的家", "第一集"],
+  "metadata": {
+    "created_at": "2026-07-15T00:00:00+08:00",
+    "updated_at": "2026-07-15T00:00:00+08:00",
+    "status": "approved"
+  }
+}

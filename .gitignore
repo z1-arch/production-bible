@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+*.egg
+
+# 生成的提示词（输出）
+06_prompts/**/*_prompt.json
+06_prompts/**/run_report.json
+
+# 管线运行记录
+08_pipeline/runs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 环境
+.env
+.env.local
+
+# 日志
+*.log
+
+# 测试
+.pytest_cache/
+.coverage
+htmlcov/
+
+# 索引文件（自动生成）
+**/INDEX.json
+
+# 临时文件
+tmp/
+temp/

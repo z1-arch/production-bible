@@ -1,0 +1,182 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://production-bible.local/schemas/style_bible.schema.json",
+  "title": "视觉风格圣经",
+  "description": "全剧统一的视觉风格定义、摄影语言、色彩脚本、构图规则等",
+  "type": "object",
+
+  "properties": {
+    "project_id": { "type": "string" },
+    "version": { "$ref": "common.schema.json#/definitions/version" },
+
+    "visual_style": {
+      "type": "object",
+      "properties": {
+        "description": { "$ref": "common.schema.json#/definitions/localizedString" },
+        "style_keywords": { "type": "array", "items": { "type": "string" } },
+        "reference_films": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "title": { "type": "string" },
+              "aspect": { "type": "string", "description": "参考的具体方面" },
+              "notes": { "type": "string" }
+            }
+          }
+        },
+        "aspect_ratio": { "type": "string", "enum": ["16:9", "21:9", "4:3", "1.85:1", "2.35:1", "2.39:1"] },
+        "resolution": { "type": "string", "enum": ["1080p", "2K", "4K", "6K", "8K"] },
+        "color_space": { "type": "string", "enum": ["sRGB", "DCI-P3", "Rec.709", "Rec.2020", "ACES"] },
+        "frame_rate": { "type": "integer", "enum": [24, 25, 30, 60] },
+        "depth_of_field": { "type": "string", "enum": ["shallow", "medium", "deep", "variable"] }
+      },
+      "required": ["description", "style_keywords", "aspect_ratio", "resolution"]
+    },
+
+    "camera_language": {
+      "type": "object",
+      "properties": {
+        "philosophy": { "type": "string", "description": "摄影哲学：写实主义/表现主义/混合" },
+        "shot_preferences": {
+          "type": "object",
+          "properties": {
+            "dialogue": { "type": "array", "items": { "type": "string" } },
+            "action": { "type": "array", "items": { "type": "string" } },
+            "emotional": { "type": "array", "items": { "type": "string" } },
+            "establishing": { "type": "array", "items": { "type": "string" } },
+            "mystical": { "type": "array", "items": { "type": "string" } }
+          }
+        },
+        "movement_rules": { "type": "array", "items": { "type": "string" } },
+        "rules": { "type": "array", "items": { "type": "string" }, "description": "摄影规则列表" }
+      },
+      "required": ["philosophy", "rules"]
+    },
+
+    "lens_language": {
+      "type": "object",
+      "properties": {
+        "wide": { "type": "string", "description": "广角镜头的使用场景" },
+        "standard": { "type": "string", "description": "标准镜头的使用场景" },
+        "telephoto": { "type": "string", "description": "长焦镜头的使用场景" },
+        "specialty": { "type": "string", "description": "特殊镜头（微距/移轴/变形宽银幕）" },
+        "rules": { "type": "array", "items": { "type": "string" } }
+      },
+      "required": ["rules"]
+    },
+
+    "color_script": {
+      "type": "object",
+      "properties": {
+        "overall_palette": {
+          "type": "object",
+          "properties": {
+            "name": { "type": "string" },
+            "description": { "type": "string" },
+            "colors": { "$ref": "common.schema.json#/definitions/colorPalette" }
+          },
+          "required": ["name", "colors"]
+        },
+        "act_palettes": {
+          "type": "object",
+          "description": "每幕/每阶段的色彩方案",
+          "properties": {
+            "everyday_life": { "$ref": "common.schema.json#/definitions/colorPalette" },
+            "mystery_reveal": { "$ref": "common.schema.json#/definitions/colorPalette" },
+            "cultivation": { "$ref": "common.schema.json#/definitions/colorPalette" },
+            "conflict": { "$ref": "common.schema.json#/definitions/colorPalette" },
+            "climax": { "$ref": "common.schema.json#/definitions/colorPalette" },
+            "resolution": { "$ref": "common.schema.json#/definitions/colorPalette" }
+          }
+        },
+        "character_palettes": {
+          "type": "object",
+          "description": "角色专属色彩",
+          "patternProperties": {
+            "^CHAR_": { "$ref": "common.schema.json#/definitions/colorPalette" }
+          }
+        },
+        "color_rules": { "type": "array", "items": { "type": "string" } }
+      },
+      "required": ["overall_palette", "color_rules"]
+    },
+
+    "lighting_rules": {
+      "type": "object",
+      "properties": {
+        "philosophy": { "type": "string" },
+        "mood_to_lighting": {
+          "type": "object",
+          "patternProperties": {
+            ".*": {
+              "type": "object",
+              "properties": {
+                "type": { "type": "string" },
+                "intensity": { "type": "string" },
+                "color_temp": { "type": "integer" }
+              }
+            }
+          }
+        },
+        "supernatural_lighting": { "type": "string", "description": "超自然场景的灯光规则" },
+        "rules": { "type": "array", "items": { "type": "string" } }
+      },
+      "required": ["philosophy", "rules"]
+    },
+
+    "composition_rules": {
+      "type": "object",
+      "properties": {
+        "defaults": { "type": "array", "items": { "type": "string" } },
+        "dialogue_scene": { "type": "string" },
+        "action_scene": { "type": "string" },
+        "cultivation_scene": { "type": "string" },
+        "rules": { "type": "array", "items": { "type": "string" } }
+      },
+      "required": ["rules"]
+    },
+
+    "editing_rules": {
+      "type": "object",
+      "properties": {
+        "pacing_philosophy": { "type": "string" },
+        "average_shot_length": { "type": "number", "description": "平均镜头时长（秒）" },
+        "dialogue_cutting": { "type": "string" },
+        "action_cutting": { "type": "string" },
+        "transition_preferences": { "type": "array", "items": { "type": "string" } },
+        "rules": { "type": "array", "items": { "type": "string" } }
+      },
+      "required": ["pacing_philosophy", "rules"]
+    },
+
+    "world_tone": {
+      "type": "object",
+      "properties": {
+        "description": { "$ref": "common.schema.json#/definitions/localizedString" },
+        "themes": { "type": "array", "items": { "type": "string" } },
+        "atmosphere": { "type": "string" },
+        "modern_vs_mystical_ratio": { "type": "number", "minimum": 0, "maximum": 1 },
+        "rules": { "type": "array", "items": { "type": "string" } }
+      },
+      "required": ["description", "themes"]
+    },
+
+    "prompt_rules": {
+      "type": "object",
+      "properties": {
+        "global_prefix": { "type": "string", "description": "所有正向提示词的前缀（注入到每个生成的提示词开头）" },
+        "global_suffix": { "type": "string", "description": "所有正向提示词的后缀" },
+        "global_negative": { "type": "string", "description": "全局反向提示词" },
+        "negative_keywords": { "type": "array", "items": { "type": "string" } },
+        "quality_boosters": { "type": "array", "items": { "type": "string" } },
+        "consistency_tokens": { "type": "array", "items": { "type": "string" }, "description": "用于保持角色/场景一致性的token" },
+        "rules": { "type": "array", "items": { "type": "string" } }
+      },
+      "required": ["global_prefix", "global_negative", "negative_keywords", "quality_boosters"]
+    }
+  },
+
+  "required": ["project_id", "version", "visual_style", "camera_language", "lens_language", "color_script", "lighting_rules", "composition_rules", "editing_rules", "world_tone", "prompt_rules"],
+  "additionalProperties": false
+}

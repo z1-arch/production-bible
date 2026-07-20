@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://production-bible.local/schemas/pipeline_config.schema.json",
+  "title": "管线配置",
+  "description": "生产管线的全局配置——生成参数、输出路径、模型设置等",
+  "type": "object",
+
+  "properties": {
+    "project_name": { "type": "string" },
+    "version": { "$ref": "common.schema.json#/definitions/version" },
+
+    "paths": {
+      "type": "object",
+      "properties": {
+        "characters_dir": { "type": "string", "default": "01_characters" },
+        "costumes_dir": { "type": "string", "default": "02_costumes" },
+        "locations_dir": { "type": "string", "default": "03_locations" },
+        "props_dir": { "type": "string", "default": "04_props" },
+        "storyboard_dir": { "type": "string", "default": "05_storyboard" },
+        "prompts_output_dir": { "type": "string", "default": "06_prompts" },
+        "audio_dir": { "type": "string", "default": "07_audio" },
+        "assets_dir": { "type": "string", "default": "assets" },
+        "output_root": { "type": "string", "default": "output" }
+      }
+    },
+
+    "image_generation": {
+      "type": "object",
+      "properties": {
+        "provider": { "type": "string", "enum": ["midjourney", "dalle", "sd", "comfyui", "firefly", "custom"] },
+        "model": { "type": "string" },
+        "default_width": { "type": "integer", "default": 1920 },
+        "default_height": { "type": "integer", "default": 1080 },
+        "batch_size": { "type": "integer", "default": 4 },
+        "seed": { "type": "integer", "description": "随机种子，null则随机" },
+        "cfg_scale": { "type": "number", "minimum": 1, "maximum": 30, "default": 7 },
+        "steps": { "type": "integer", "minimum": 1, "maximum": 150, "default": 30 },
+        "extra_params": { "type": "object" }
+      },
+      "required": ["provider", "model"]
+    },
+
+    "video_generation": {
+      "type": "object",
+      "properties": {
+        "provider": { "type": "string", "enum": ["runway", "pika", "kling", "sora", "custom"] },
+        "model": { "type": "string" },
+        "default_duration_seconds": { "type": "number", "default": 5 },
+        "fps": { "type": "integer", "default": 24 },
+        "motion_strength": { "type": "number", "minimum": 0, "maximum": 10 },
+        "extra_params": { "type": "object" }
+      },
+      "required": ["provider", "model"]
+    },
+
+    "voice_generation": {
+      "type": "object",
+      "properties": {
+        "provider": { "type": "string", "enum": ["elevenlabs", "openai_tts", "azure_tts", "custom"] },
+        "model": { "type": "string" },
+        "default_language": { "type": "string", "default": "zh-CN" },
+        "extra_params": { "type": "object" }
+      },
+      "required": ["provider", "model"]
+    },
+
+    "subtitle": {
+      "type": "object",
+      "properties": {
+        "font": { "type": "string" },
+        "font_size": { "type": "integer" },
+        "primary_language": { "type": "string", "default": "zh-CN" },
+        "secondary_language": { "type": "string", "default": "en-US" },
+        "position": { "type": "string", "enum": ["bottom", "top", "custom"], "default": "bottom" },
+        "style": { "type": "object" }
+      }
+    },
+
+    "validation": {
+      "type": "object",
+      "properties": {
+        "strict_mode": { "type": "boolean", "default": true },
+        "check_references": { "type": "boolean", "default": true, "description": "验证所有引用ID在库中存在" },
+        "check_prompt_completeness": { "type": "boolean", "default": true },
+        "require_reference_images": { "type": "boolean", "default": false },
+        "max_warnings": { "type": "integer", "default": 50 }
+      }
+    },
+
+    "logging": {
+      "type": "object",
+      "properties": {
+        "level": { "type": "string", "enum": ["DEBUG", "INFO", "WARNING", "ERROR"], "default": "INFO" },
+        "format": { "type": "string", "default": "%(asctime)s [%(levelname)s] %(name)s: %(message)s" },
+        "output_file": { "type": "string" }
+      }
+    }
+  },
+
+  "required": ["project_name", "version", "image_generation", "video_generation", "voice_generation"],
+  "additionalProperties": false
+}

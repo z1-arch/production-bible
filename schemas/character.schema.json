@@ -1,0 +1,176 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://production-bible.local/schemas/character.schema.json",
+  "title": "角色定义",
+  "description": "角色资产——所有角色信息的唯一数据源。场景通过 asset_id 引用角色，绝不复制角色描述。",
+  "type": "object",
+
+  "properties": {
+    "asset_id": { "$ref": "common.schema.json#/definitions/assetId" },
+    "name": { "$ref": "common.schema.json#/definitions/localizedString" },
+    "version": { "$ref": "common.schema.json#/definitions/version" },
+
+    "biography": {
+      "type": "object",
+      "properties": {
+        "summary": {
+          "$ref": "common.schema.json#/definitions/localizedString",
+          "description": "一句话角色概述，用于快速索引"
+        },
+        "full": {
+          "$ref": "common.schema.json#/definitions/localizedString",
+          "description": "完整背景故事（300-500字）"
+        },
+        "age": { "type": "integer", "minimum": 1, "maximum": 10000 },
+        "gender": { "type": "string", "enum": ["male", "female", "non_binary", "unknown"] },
+        "occupation": { "$ref": "common.schema.json#/definitions/localizedString" },
+        "birthplace": { "$ref": "common.schema.json#/definitions/localizedString" },
+        "motivation": { "$ref": "common.schema.json#/definitions/localizedString" },
+        "arc": { "$ref": "common.schema.json#/definitions/localizedString", "description": "角色成长弧线" },
+        "secrets": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "角色秘密（用于剧情展开）"
+        }
+      },
+      "required": ["summary", "full", "age", "gender", "motivation"]
+    },
+
+    "appearance": {
+      "type": "object",
+      "description": "外观——所有外观描述的唯一来源",
+      "properties": {
+        "height_cm": { "type": "number", "minimum": 50, "maximum": 300 },
+        "build": {
+          "type": "string",
+          "enum": ["slim", "athletic", "average", "stocky", "muscular", "petite", "tall_and_lean"]
+        },
+        "skin": {
+          "type": "object",
+          "properties": {
+            "tone": { "type": "string" },
+            "features": { "type": "array", "items": { "type": "string" }, "description": "痣、疤痕等特征" }
+          },
+          "required": ["tone"]
+        },
+        "face": {
+          "type": "object",
+          "properties": {
+            "shape": { "type": "string", "enum": ["oval", "round", "square", "heart", "diamond", "long", "triangle"] },
+            "description": { "$ref": "common.schema.json#/definitions/localizedString" },
+            "eyes": { "type": "string", "description": "眼睛颜色、形状、特点" },
+            "eyebrows": { "type": "string", "description": "眉形" },
+            "nose": { "type": "string" },
+            "lips": { "type": "string" },
+            "jawline": { "type": "string" },
+            "distinguishing_features": { "type": "array", "items": { "type": "string" } }
+          },
+          "required": ["shape", "description", "eyes"]
+        },
+        "hair": {
+          "type": "object",
+          "properties": {
+            "color": { "type": "string" },
+            "style": { "type": "string" },
+            "length": { "type": "string", "enum": ["bald", "buzz", "short", "medium", "long", "very_long"] },
+            "texture": { "type": "string", "enum": ["straight", "wavy", "curly", "coily", "mixed"] },
+            "description": { "$ref": "common.schema.json#/definitions/localizedString" }
+          },
+          "required": ["color", "style", "length"]
+        },
+        "expressions": {
+          "type": "object",
+          "description": "角色标志性表情集合",
+          "properties": {
+            "neutral": { "type": "string", "description": "中性表情" },
+            "happy": { "type": "string" },
+            "angry": { "type": "string" },
+            "sad": { "type": "string" },
+            "surprised": { "type": "string" },
+            "fearful": { "type": "string" },
+            "determined": { "type": "string" },
+            "mysterious": { "type": "string" }
+          },
+          "required": ["neutral"]
+        }
+      },
+      "required": ["height_cm", "build", "face", "hair"]
+    },
+
+    "outfits": {
+      "type": "array",
+      "description": "角色服装引用列表（引用02_costumes中的服装）",
+      "items": {
+        "type": "object",
+        "properties": {
+          "costume_id": { "$ref": "common.schema.json#/definitions/assetId" },
+          "is_default": { "type": "boolean", "default": false },
+          "context": { "type": "string", "description": "穿着场景：日常/战斗/正式/修炼" }
+        },
+        "required": ["costume_id"]
+      }
+    },
+
+    "voice": { "$ref": "common.schema.json#/definitions/voiceProfile" },
+
+    "relationships": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "target_character_id": { "$ref": "common.schema.json#/definitions/assetId" },
+          "type": {
+            "type": "string",
+            "enum": ["family", "friend", "enemy", "rival", "lover", "mentor", "student", "colleague", "ally", "neutral"]
+          },
+          "description": { "$ref": "common.schema.json#/definitions/localizedString" },
+          "dynamics": { "type": "string" }
+        },
+        "required": ["target_character_id", "type"]
+      }
+    },
+
+    "prompts": {
+      "type": "object",
+      "properties": {
+        "image_positive": { "type": "string", "description": "角色正向图像提示词" },
+        "image_negative": { "type": "string", "description": "角色反向图像提示词" },
+        "character_sheet_prompt": { "type": "string", "description": "角色设定图提示词（多角度）" },
+        "expression_sheet_prompt": { "type": "string", "description": "角色表情集提示词" }
+      },
+      "required": ["image_positive", "image_negative"]
+    },
+
+    "reference_images": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "path": { "type": "string", "format": "uri-reference" },
+          "type": { "type": "string", "enum": ["character_sheet", "portrait", "full_body", "expression_sheet", "action_pose", "reference"] },
+          "description": { "type": "string" }
+        },
+        "required": ["path", "type"]
+      }
+    },
+
+    "tags": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "标签：主角/反派/配角/龙套、人族/妖族/修士等"
+    },
+
+    "metadata": {
+      "type": "object",
+      "properties": {
+        "created_at": { "type": "string", "format": "date-time" },
+        "updated_at": { "type": "string", "format": "date-time" },
+        "author": { "type": "string" },
+        "status": { "type": "string", "enum": ["draft", "review", "approved", "archived"] }
+      }
+    }
+  },
+
+  "required": ["asset_id", "name", "version", "biography", "appearance", "prompts", "tags"],
+  "additionalProperties": false
+}

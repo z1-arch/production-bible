@@ -1,0 +1,70 @@
+{
+  "project_name": "重生魔都，我执掌龙脉",
+  "version": "1.0.0",
+
+  "paths": {
+    "characters_dir": "01_characters",
+    "costumes_dir": "02_costumes",
+    "locations_dir": "03_locations",
+    "props_dir": "04_props",
+    "storyboard_dir": "05_storyboard",
+    "prompts_output_dir": "06_prompts",
+    "audio_dir": "07_audio",
+    "output_root": "output"
+  },
+
+  "image_generation": {
+    "provider": "comfyui",
+    "model": "stable-diffusion-xl",
+    "default_width": 1920,
+    "default_height": 816,
+    "batch_size": 4,
+    "seed": null,
+    "cfg_scale": 7.0,
+    "steps": 30,
+    "extra_params": {
+      "sampler": "dpmpp_2m",
+      "scheduler": "karras",
+      "denoise": 1.0
+    }
+  },
+
+  "video_generation": {
+    "provider": "kling",
+    "model": "kling-v1",
+    "default_duration_seconds": 5.0,
+    "fps": 24,
+    "motion_strength": 5.0,
+    "extra_params": {}
+  },
+
+  "voice_generation": {
+    "provider": "elevenlabs",
+    "model": "eleven_multilingual_v2",
+    "default_language": "zh-CN",
+    "extra_params": {}
+  },
+
+  "subtitle": {
+    "font": "Noto Sans SC",
+    "font_size": 24,
+    "primary_language": "zh-CN",
+    "secondary_language": "en-US",
+    "position": "bottom",
+    "style": {}
+  },
+
+  "validation": {
+    "strict_mode": true,
+    "check_references": true,
+    "check_prompt_completeness": true,
+    "require_reference_images": false,
+    "max_warnings": 50
+  },
+
+  "logging": {
+    "level": "INFO",
+    "format": "%(asctime)s [%(levelname)s] %(name)s: %(message)s",
+    "output_file": null
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "$schema": "../schemas/costume.schema.json",
+  "asset_id": "COST_LIN_FENG_DEFAULT",
+  "name": {
+    "zh_CN": "林风日常装",
+    "en_US": "Lin Feng Daily Outfit"
+  },
+  "version": "1.0.0",
+
+  "character_id": "CHAR_LIN_FENG",
+
+  "category": "default",
+
+  "season": "autumn",
+
+  "appearance": {
+    "top": "白色纯棉圆领短袖T恤，版型修身但不紧绷，领口微弹。面料柔软有垂感，胸口无图案，干净简洁。",
+    "bottom": "深靛蓝色修身牛仔裤，中腰直筒微收脚，膝盖处有自然的穿着褶皱。面料为中等厚度丹宁，有轻微水洗做旧效果。",
+    "outerwear": "深炭灰色飞行员夹克（Bomber Jacket），尼龙面料带哑光质感，罗纹领口、袖口和下摆。左臂有极简的条形拉链口袋装饰。里衬为暗橙色涤纶，翻领时露出一点亮色点缀。",
+    "footwear": "米白色低帮帆布鞋，橡胶鞋头微微泛黄（做旧感），白色鞋带松散系法，鞋底侧面有轻微磨损痕迹。",
+    "accessories": [
+      {
+        "item": "黑色尼龙编织手环，右手腕，简约无装饰",
+        "prop_id": ""
+      },
+      {
+        "item": "深灰色帆布单肩斜挎包，日常通勤用，略有使用痕迹",
+        "prop_id": ""
+      },
+      {
+        "item": "父母留下的龙纹古玉，以黑绳穿起挂于颈间，日常藏于T恤之下，偶尔外露",
+        "prop_id": "PROP_DRAGON_JADE"
+      }
+    ],
+    "description": {
+      "zh_CN": "整体造型为现代都市休闲风格，暗色系为主，层次分明。深灰夹克叠穿白色T恤形成经典深浅对比，修身牛仔裤与帆布鞋保持青春感。整体穿搭简洁实用，符合年轻白领的日常形象，同时暗色调带出一丝内敛的疏离感。古玉挂坠是造型中唯一的非现代元素，暗示角色不平凡的身份。",
+      "en_US": "Overall modern urban casual style with a predominantly dark color palette and clear layering. The charcoal gray bomber jacket layered over a white t-shirt creates a classic contrast, while slim-fit jeans and canvas sneakers maintain a youthful feel. The look is clean and practical, fitting a young office worker's daily image, with the dark tones conveying a subtle sense of reserved detachment. The ancient jade pendant is the only non-modern element, hinting at the character's extraordinary identity."
+    }
+  },
+
+  "materials": [
+    "尼龙（夹克外壳）",
+    "纯棉（T恤、内衬）",
+    "丹宁/牛仔布（裤子）",
+    "帆布（鞋子）",
+    "涤纶（夹克里衬）",
+    "天然玉石（古玉吊坠）",
+    "编织尼龙（手环）",
+    "棉麻混纺（斜挎包）"
+  ],
+
+  "colors": {
+    "primary": "#2C2C2C",
+    "secondary": "#1A3A5C",
+    "accent": "#E8E8E8",
+    "shadow": "#0F0F0F",
+    "highlight": "#D4A574"
+  },
+
+  "style_influence": "现代都市休闲风（Urban Casual），参考日系简约通勤穿搭与韩系街头层次感，在实用性和造型感之间取得平衡",
+
+  "prompts": {
+    "positive": "Full body shot of a 24-year-old Chinese man, 178cm tall, slim build, East Asian with fair cool-toned skin. Wearing a modern urban casual outfit consisting of a dark charcoal gray matte-finish nylon bomber jacket with ribbed collar, cuffs and hem, a plain white cotton crew-neck t-shirt visible at the collar, dark indigo blue slim-fit mid-rise jeans with subtle washed distressing and natural wear creases at the knees, and off-white low-top canvas sneakers with slightly yellowed rubber toe caps showing gentle wear. A simple black woven nylon bracelet on the right wrist. A dark gray canvas crossbody messenger bag slung casually across the body. A piece of ancient jade carved with dragon patterns hangs from a thin black cord around the neck, partially visible beneath the t-shirt collar. Studio lighting setup: three-point lighting with a soft key light at 45 degrees, subtle fill from the opposite side, and a gentle rim light to separate from the neutral gray background. Full body standing pose, relaxed natural stance, hands slightly in jacket pockets. Shot on Arri Alexa LF, 35mm lens at f/4, full body in frame, photorealistic, high detail on fabric textures, film grain, neutral color grading. Clean product-photography lighting for costume reference.",
+    "negative": "anime, manga, cartoon, 3D render, CGI, illustration, drawing, painting, sketch, stylized, cel-shaded, video game character, chibi, deformed, bad anatomy, cropped, out of frame, watermark, text, logo, blurry, low resolution, overexposed, oversaturated, unrealistic clothing physics, floating accessories, incorrect fabric draping, western model, non-Asian face, formal wear, suit, tie, sportswear, logos, branding, graphic prints on t-shirt",
+    "detail_prompt": "Macro detail shots of costume elements, photorealistic, cinematic. Close-up of the ancient dragon jade pendant — pale celadon green jade with carved dragon motifs, visible veining in the stone, threaded on a black waxed cotton cord. Close-up of the bomber jacket fabric texture — matte nylon weave visible, ribbed knit collar detail, subtle stitching. Close-up of the distressed denim texture — indigo warp and white weft visible, subtle whiskering and honeycomb fading patterns. Close-up of canvas sneaker texture and natural wear. All shot on Arri Alexa LF with 100mm macro lens at f/5.6, soft diffused lighting, neutral gray background. Photorealistic fabric texture, thread-level detail, 8K resolution."
+  },
+
+  "reference_images": [
+    {
+      "path": "assets/costumes/lin_feng_default/front_v1.png",
+      "type": "front",
+      "description": "林风日常装——正面全身"
+    },
+    {
+      "path": "assets/costumes/lin_feng_default/back_v1.png",
+      "type": "back",
+      "description": "林风日常装——背面全身"
+    },
+    {
+      "path": "assets/costumes/lin_feng_default/side_v1.png",
+      "type": "side",
+      "description": "林风日常装——侧面全身"
+    },
+    {
+      "path": "assets/costumes/lin_feng_default/detail_jacket_v1.png",
+      "type": "detail",
+      "description": "夹克面料与细节特写"
+    },
+    {
+      "path": "assets/costumes/lin_feng_default/detail_jade_v1.png",
+      "type": "detail",
+      "description": "古玉吊坠特写"
+    },
+    {
+      "path": "assets/costumes/lin_feng_default/fabric_swatch_v1.png",
+      "type": "fabric_swatch",
+      "description": "面料色卡参考——尼龙、丹宁、帆布"
+    }
+  ],
+
+  "metadata": {
+    "created_at": "2026-07-15T00:00:00+08:00",
+    "updated_at": "2026-07-15T00:00:00+08:00",
+    "status": "draft"
+  }
+}

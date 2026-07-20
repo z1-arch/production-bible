@@ -1,0 +1,206 @@
+{
+  "asset_id": "LOC_SHANGHAI_BUND",
+  "name": {
+    "zh_CN": "上海外滩",
+    "en_US": "The Bund, Shanghai"
+  },
+  "version": "1.0.0",
+
+  "category": "waterfront",
+
+  "architecture": {
+    "style": "外滩万国建筑博览群（新古典主义/装饰艺术）+ 对岸陆家嘴现代摩天楼群",
+    "era": "2020年代",
+    "materials": ["花岗岩", "大理石", "玻璃幕墙", "钢结构", "混凝土"],
+    "scale": "epic",
+    "description": {
+      "zh_CN": "上海最具标志性的滨水区域。一侧是20世纪初的欧式建筑群，另一侧是浦东的现代天际线。黄浦江从中间流过。外滩步道上，游客与本地人交织。路灯、长椅、历史建筑的暖色灯光与现代LED广告屏形成对比。空气中总有江水的气息和城市的低鸣。",
+      "en_US": "Shanghai's most iconic waterfront. One side: early 20th century European-style buildings. Other side: Pudong's futuristic skyline. Huangpu River flows between. Tourists and locals on the promenade. Warm historic building lights contrast with modern LED screens. River scent and city hum always present."
+    },
+    "key_features": [
+      "黄浦江S形弯道",
+      "外滩万国建筑群（海关大楼、和平饭店等）",
+      "浦东天际线（东方明珠、上海中心大厦、金茂大厦）",
+      "外滩步道与防汛墙",
+      "历史街灯",
+      "江面船舶灯光",
+      "夜晚建筑灯光秀"
+    ]
+  },
+
+  "weather_presets": [
+    {
+      "preset_id": "clear_day",
+      "condition": "clear",
+      "prompt_modifier": "Clear blue sky, bright sunlight, sharp shadows, visibility to the horizon, golden sunlight on buildings, vivid colors",
+      "visual_effects": ["sharp_shadows", "blue_sky", "sparkling_water"]
+    },
+    {
+      "preset_id": "twilight_clear",
+      "condition": "clear",
+      "prompt_modifier": "Twilight transition, sky gradient from warm gold to deep indigo, city lights beginning to illuminate, last sunlight catching building edges, atmospheric haze over river, long soft shadows",
+      "visual_effects": ["atmospheric_haze", "golden_hour_rim_light", "city_lights_emerging"]
+    },
+    {
+      "preset_id": "night_clear",
+      "condition": "clear",
+      "prompt_modifier": "Deep night sky, city fully illuminated, building lights reflecting in river, historic buildings with warm tungsten glow, Pudong LED displays creating cool blue reflections, stars barely visible above light pollution",
+      "visual_effects": ["light_reflections_on_water", "tungsten_warm_glow", "LED_cool_glow", "bokeh_lights"]
+    },
+    {
+      "preset_id": "rainy_night",
+      "condition": "rain",
+      "prompt_modifier": "Light rain falling, wet pavement reflecting city lights, misty atmosphere softening distant buildings, umbrellas in crowd, water droplets on lens, saturated reflections on ground, romantic melancholy atmosphere",
+      "visual_effects": ["wet_reflections", "rain_streaks", "mist", "lens_droplets", "soft_glow"]
+    },
+    {
+      "preset_id": "foggy_morning",
+      "condition": "fog",
+      "prompt_modifier": "Dense morning fog rolling off the river, buildings emerging from mist like islands, diffused soft light, muted colors, mysterious atmosphere, limited visibility creating isolation, silent and still before the city wakes",
+      "visual_effects": ["fog_layers", "diffused_light", "muted_colors", "limited_visibility"]
+    }
+  ],
+
+  "lighting_presets": [
+    {
+      "preset_id": "golden_hour_warm",
+      "time_of_day": "golden_hour",
+      "setup": {
+        "type": "natural",
+        "intensity": "medium_key",
+        "color_temperature": 3500,
+        "direction": "side",
+        "hardness": "soft"
+      },
+      "prompt_modifier": "Golden hour sunlight, warm golden tones, long atmospheric shadows, buildings bathed in amber light, rim light on architectural details"
+    },
+    {
+      "preset_id": "blue_hour_moody",
+      "time_of_day": "blue_hour",
+      "setup": {
+        "type": "natural",
+        "intensity": "low_key",
+        "color_temperature": 10000,
+        "direction": "back",
+        "hardness": "diffused"
+      },
+      "prompt_modifier": "Blue hour ambient light, deep blue sky, cool cyan tones, city lights as warm counterpoints, long exposure mood, dreamy atmosphere"
+    },
+    {
+      "preset_id": "night_city_mix",
+      "time_of_day": "night",
+      "setup": {
+        "type": "practical",
+        "intensity": "low_key",
+        "color_temperature": 3200,
+        "direction": "three_quarter",
+        "hardness": "mixed"
+      },
+      "prompt_modifier": "Mixed city lighting, warm tungsten from historic buildings, cool LED from modern skyscrapers, neon accents, practical street lamps, light reflections on wet surfaces"
+    },
+    {
+      "preset_id": "storm_light",
+      "time_of_day": "dusk",
+      "setup": {
+        "type": "natural",
+        "intensity": "low_key",
+        "color_temperature": 7000,
+        "direction": "top",
+        "hardness": "diffused"
+      },
+      "prompt_modifier": "Stormy dusk, dramatic cloud formations, occasional lightning illuminating sky, muted desaturated colors, rain-streaked atmosphere, dramatic contrast"
+    }
+  ],
+
+  "mood_presets": [
+    {
+      "preset_id": "mysterious_encounter",
+      "mood": {
+        "primary": "神秘而庄严",
+        "secondary": "隐隐的不安",
+        "intensity": 6,
+        "color_grade": {
+          "primary": "#2C3E50",
+          "secondary": "#D4A574",
+          "accent": "#FFD700",
+          "shadow": "#1A1A2E",
+          "highlight": "#F5E6D3"
+        }
+      },
+      "prompt_modifier": "Mysterious yet majestic atmosphere, subtle unease beneath beauty, something ancient stirring"
+    },
+    {
+      "preset_id": "lonely_reflection",
+      "mood": {
+        "primary": "孤独",
+        "secondary": "沉思",
+        "intensity": 5,
+        "color_grade": {
+          "primary": "#4A5568",
+          "secondary": "#718096",
+          "accent": "#A0AEC0",
+          "shadow": "#1A202C",
+          "highlight": "#CBD5E0"
+        }
+      },
+      "prompt_modifier": "Solitary atmosphere, contemplative, isolated figure against vast cityscape, quiet introspection"
+    },
+    {
+      "preset_id": "urban_melancholy",
+      "mood": {
+        "primary": "都市忧伤",
+        "secondary": "疏离感",
+        "intensity": 4,
+        "color_grade": {
+          "primary": "#2D3748",
+          "secondary": "#4A5568",
+          "accent": "#C9A96E",
+          "shadow": "#171923",
+          "highlight": "#E2E8F0"
+        }
+      },
+      "prompt_modifier": "Urban melancholy, beautiful but cold, sense of alienation in the crowd, poetic sadness"
+    }
+  ],
+
+  "camera_preferences": {
+    "preferred_shots": ["extreme_wide", "wide", "aerial"],
+    "preferred_lenses": ["18mm", "24mm", "35mm"],
+    "preferred_movements": ["crane_down", "drone", "steadicam"],
+    "notes": "外滩场景优先使用广角定场镜头建立空间感，然后过渡到人物中近景。航拍/大摇臂是标志性视角。"
+  },
+
+  "soundscape": {
+    "ambient": ["江水拍岸", "远处轮船汽笛", "游客人声", "车辆交通", "风声穿过建筑", "江鸥鸣叫"],
+    "reverb": "outdoor",
+    "audio_prompt": "Shanghai Bund waterfront ambience, gentle river waves, distant ship horns, muffled crowd chatter, city traffic drone, seagulls, wind through historic buildings, peaceful yet alive"
+  },
+
+  "prompts": {
+    "establishing_shot": "Wide establishing shot of Shanghai Bund at twilight, historic colonial buildings on one side illuminated with warm tungsten lights, Pudong futuristic skyline with Oriental Pearl Tower and Shanghai Tower across the Huangpu River, river curving through frame, golden hour sky gradient from warm amber to deep indigo, city lights beginning to glow, atmospheric haze over water",
+    "wide": "Wide shot of Bund promenade, crowds of people walking along riverfront, historic architecture forming backdrop, river and Pudong skyline in distance, late afternoon sunlight casting long shadows",
+    "medium": "Medium shot at Bund railing, figure looking out across river toward Pudong skyline, historic lamp posts framing composition, warm evening light",
+    "close_up": "Close-up of hands resting on Bund's iconic railing, weathered stone texture, river and skyline reflected in background",
+    "detail": "Detail shot of historic building facade details, weathered stone carvings, warm tungsten lamp glow, shallow depth of field",
+    "negative": "cyberpunk aesthetic, neon overload, futuristic hover vehicles, sci-fi elements, anime style, cartoon, illustration, empty streets, daylight harsh shadows"
+  },
+
+  "reference_images": [
+    {
+      "path": "assets/references/locations/ref_bund_twilight_01.png",
+      "type": "establishing"
+    },
+    {
+      "path": "assets/references/locations/ref_bund_night_01.png",
+      "type": "mood_board"
+    }
+  ],
+
+  "tags": ["上海", "外滩", "黄浦江", "地标", "城市", "水岸", "第一集开场"],
+
+  "metadata": {
+    "created_at": "2026-07-15T00:00:00+08:00",
+    "updated_at": "2026-07-15T00:00:00+08:00",
+    "status": "approved"
+  }
+}

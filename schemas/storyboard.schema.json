@@ -1,0 +1,194 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://production-bible.local/schemas/storyboard.schema.json",
+  "title": "分镜/剧集定义",
+  "description": "完整的剧集分镜数据——剧集→场次→镜头→完整的提示词组装",
+  "type": "object",
+
+  "properties": {
+    "episode_id": {
+      "type": "string",
+      "pattern": "^EP_\\d{2,3}$",
+      "description": "剧集ID，如 EP_01"
+    },
+    "title": { "$ref": "common.schema.json#/definitions/localizedString" },
+    "version": { "$ref": "common.schema.json#/definitions/version" },
+
+    "meta": {
+      "type": "object",
+      "properties": {
+        "season": { "type": "integer", "minimum": 1 },
+        "episode_number": { "type": "integer", "minimum": 1 },
+        "total_scenes": { "type": "integer" },
+        "total_shots": { "type": "integer" },
+        "estimated_duration_minutes": { "type": "number" },
+        "genre_tags": { "type": "array", "items": { "type": "string" } },
+        "synopsis": { "$ref": "common.schema.json#/definitions/localizedString" },
+        "prev_episode": { "type": "string", "description": "上一集ID" },
+        "next_episode": { "type": "string", "description": "下一集ID" },
+        "status": { "type": "string", "enum": ["outline", "script", "storyboarded", "in_production", "complete"] }
+      },
+      "required": ["season", "episode_number", "synopsis"]
+    },
+
+    "script": {
+      "type": "object",
+      "properties": {
+        "path": { "type": "string", "description": "剧本文件路径" },
+        "format": { "type": "string", "enum": ["fountain", "markdown", "final_draft", "custom"] },
+        "version": { "type": "string" }
+      }
+    },
+
+    "scenes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "properties": {
+          "scene_id": {
+            "type": "string",
+            "pattern": "^EP\\d{2}_SC\\d{2}$",
+            "description": "场次ID，如 EP01_SC01"
+          },
+          "scene_number": { "type": "integer", "minimum": 1 },
+          "title": { "$ref": "common.schema.json#/definitions/localizedString" },
+
+          "location": {
+            "$ref": "common.schema.json#/definitions/reference",
+            "description": "引用地点库中的场景"
+          },
+
+          "time": {
+            "type": "object",
+            "properties": {
+              "time_of_day": { "type": "string" },
+              "weather": { "type": "string" },
+              "is_flashback": { "type": "boolean", "default": false },
+              "is_dream": { "type": "boolean", "default": false },
+              "narrative_time": { "type": "string", "description": "叙事时间点说明" }
+            },
+            "required": ["time_of_day"]
+          },
+
+          "mood": { "$ref": "common.schema.json#/definitions/moodDescriptor" },
+
+          "characters_in_scene": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "character_id": { "$ref": "common.schema.json#/definitions/assetId" },
+                "costume_id": { "$ref": "common.schema.json#/definitions/assetId" },
+                "status": { "type": "string", "description": "角色状态：清醒/受伤/灵力爆发/隐藏等" }
+              },
+              "required": ["character_id"]
+            }
+          },
+
+          "shots": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "properties": {
+                "shot_id": {
+                  "type": "string",
+                  "pattern": "^EP\\d{2}_SC\\d{2}_SHOT_\\d{2}$"
+                },
+                "shot_number": { "type": "integer", "minimum": 1 },
+                "duration_seconds": { "type": "number" },
+
+                "camera": { "$ref": "common.schema.json#/definitions/cameraShot" },
+
+                "lighting": {
+                  "type": "object",
+                  "properties": {
+                    "preset_id": { "type": "string", "description": "引用场景预置灯光，或自定义" },
+                    "custom_override": { "$ref": "common.schema.json#/definitions/lightingSetup" }
+                  }
+                },
+
+                "focus_character": {
+                  "$ref": "common.schema.json#/definitions/assetId",
+                  "description": "此镜头的焦点角色"
+                },
+
+                "action": { "$ref": "common.schema.json#/definitions/localizedString", "description": "此镜头中的动作" },
+                "emotion": { "type": "string", "description": "此镜头的情绪基调" },
+
+                "dialogue": {
+                  "type": "object",
+                  "properties": {
+                    "character_id": { "$ref": "common.schema.json#/definitions/assetId" },
+                    "text": { "$ref": "common.schema.json#/definitions/localizedString" },
+                    "delivery": { "type": "string", "description": "台词演绎方式" },
+                    "is_voiceover": { "type": "boolean", "default": false }
+                  }
+                },
+
+                "props_in_shot": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "prop_id": { "$ref": "common.schema.json#/definitions/assetId" },
+                      "state": { "type": "string", "description": "道具状态：手持/桌上/发光/激活等" }
+                    },
+                    "required": ["prop_id"]
+                  }
+                },
+
+                "generated_prompts": {
+                  "type": "object",
+                  "description": "由管线自动生成的提示词（生成后填充）",
+                  "properties": {
+                    "image": { "type": "string" },
+                    "video": { "type": "string" },
+                    "image_negative": { "type": "string" },
+                    "video_negative": { "type": "string" },
+                    "generated_at": { "type": "string", "format": "date-time" },
+                    "generator_version": { "type": "string" }
+                  }
+                },
+
+                "transition_from": { "$ref": "common.schema.json#/definitions/transition" },
+                "transition_to": { "$ref": "common.schema.json#/definitions/transition" },
+
+                "audio": {
+                  "type": "object",
+                  "properties": {
+                    "music": {
+                      "type": "object",
+                      "properties": {
+                        "track_id": { "$ref": "common.schema.json#/definitions/assetId" },
+                        "start_at_seconds": { "type": "number" },
+                        "volume": { "type": "number", "minimum": 0, "maximum": 1 }
+                      }
+                    },
+                    "sfx": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "sfx_id": { "$ref": "common.schema.json#/definitions/assetId" },
+                          "timing": { "type": "string", "description": "触发时机" }
+                        }
+                      }
+                    },
+                    "ambient": { "type": "string", "description": "环境音来源" }
+                  }
+                }
+              },
+              "required": ["shot_id", "shot_number", "camera", "focus_character", "action"]
+            }
+          }
+        },
+        "required": ["scene_id", "scene_number", "location", "time", "mood", "characters_in_scene", "shots"]
+      }
+    }
+  },
+
+  "required": ["episode_id", "title", "version", "meta", "scenes"],
+  "additionalProperties": false
+}

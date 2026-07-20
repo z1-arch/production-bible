@@ -1,0 +1,286 @@
+{
+  "project_id": "PROJ_DRAGON_VEINS",
+  "version": "1.0.0",
+
+  "visual_style": {
+    "description": {
+      "zh_CN": "写实电影摄影风格。以ARRI Alexa 65或Sony Venice电影机为参考，追求自然光感、电影质感和真实材质表现。画面应具有电影胶片的颗粒感和色彩深度，避免数字感过强的CGI质感。",
+      "en_US": "Realistic cinematic photography. Reference: ARRI Alexa 65 / Sony Venice cinematography. Natural lighting, filmic texture, real material rendering. Avoid overly digital CGI look."
+    },
+    "style_keywords": [
+      "cinematic photography",
+      "photorealistic",
+      "hyperrealistic",
+      "ARRI Alexa 65",
+      "anamorphic lenses",
+      "masterful cinematography",
+      "natural lighting",
+      "film grain",
+      "cinematic color grading",
+      "atmospheric"
+    ],
+    "reference_films": [
+      {"title": "一代宗师", "aspect": "光影处理、色调运用", "notes": "王家卫的写意光影，但不复制其风格"},
+      {"title": "白日焰火", "aspect": "冷峻写实的城市质感", "notes": "现代都市的冰冷与暗流"},
+      {"title": "绣春刀", "aspect": "动作与氛围的平衡", "notes": "战斗场景的写实感而非花哨"},
+      {"title": "Blade Runner 2049", "aspect": "大尺度环境与人物关系", "notes": "仅参考构图和氛围，不参考赛博朋克风格"}
+    ],
+    "aspect_ratio": "21:9",
+    "resolution": "4K",
+    "color_space": "DCI-P3",
+    "frame_rate": 24,
+    "depth_of_field": "variable"
+  },
+
+  "camera_language": {
+    "philosophy": "写实主义为主，适度表现主义。日常场景使用稳重、自然的镜头语言；超自然场景逐渐引入更具风格化的摄影（缓推、低角度、慢动作），但始终保持真实摄影的质感。摄影机是观察者，不是参与者。",
+    "shot_preferences": {
+      "dialogue": ["medium_close_up", "medium", "over_shoulder"],
+      "action": ["wide", "medium_wide", "handheld"],
+      "emotional": ["close_up", "extreme_close_up"],
+      "establishing": ["extreme_wide", "wide", "aerial"],
+      "mystical": ["low_angle", "dolly_in", "crane_up", "dutch_angle"]
+    },
+    "movement_rules": [
+      "日常对话场景：静态或极缓的Steadicam",
+      "紧张场景：手持摄影增加不安感",
+      "超自然/修炼场景：缓慢的推轨或升降",
+      "动作场景：手持 + 快速摇镜，但保留可读性",
+      "定场镜头：航拍或大摇臂缓降"
+    ],
+    "rules": [
+      "避免无动机的摄影机运动",
+      "手持摄影仅在情绪需要时使用",
+      "大量使用静态镜头，让表演和画面说话",
+      "推轨速度与情绪强度成正比"
+    ]
+  },
+
+  "lens_language": {
+    "wide": "广角（14-24mm）：用于定场镜头、环境展示、龙脉空间等宏大场景。营造空间感和压迫感。",
+    "standard": "标准（35-50mm）：用于对话场景和日常镜头。最接近人眼视觉，适合建立观众与角色的亲密感。",
+    "telephoto": "长焦（85-135mm）：用于特写和情感镜头。压缩空间，使背景虚化，将注意力集中在角色表情上。",
+    "specialty": "微距镜头用于道具特写（龙玉、符文等）。变形宽银幕镜头用于重要仪式场景。",
+    "rules": [
+      "对话场景默认50mm",
+      "人物特写使用85mm或105mm",
+      "环境定场使用18-24mm",
+      "龙脉/修炼空间使用14-18mm强化空间感",
+      "动作场景使用24-35mm保持空间可读性",
+      "浅景深用于情感高潮和主观镜头",
+      "深景深用于环境展示和多人场景"
+    ]
+  },
+
+  "color_script": {
+    "overall_palette": {
+      "name": "魔都龙脉",
+      "description": "主色调：都市冷灰 + 暖金（龙脉能量）。冷暖对比作为核心视觉主题，象征现代都市与古老力量的交织。",
+      "colors": {
+        "primary": "#2C3E50",
+        "secondary": "#D4A574",
+        "accent": "#C9A96E",
+        "shadow": "#1A1A2E",
+        "highlight": "#F5E6D3"
+      }
+    },
+    "act_palettes": {
+      "everyday_life": {
+        "primary": "#4A5568",
+        "secondary": "#A0AEC0",
+        "accent": "#D4A574",
+        "shadow": "#1A202C",
+        "highlight": "#E2E8F0"
+      },
+      "mystery_reveal": {
+        "primary": "#2D3748",
+        "secondary": "#4A5568",
+        "accent": "#C9A96E",
+        "shadow": "#1A1A2E",
+        "highlight": "#F5E6D3"
+      },
+      "cultivation": {
+        "primary": "#1A202C",
+        "secondary": "#2D3748",
+        "accent": "#FFD700",
+        "shadow": "#0D1117",
+        "highlight": "#FFF8DC"
+      },
+      "conflict": {
+        "primary": "#2C1810",
+        "secondary": "#4A2820",
+        "accent": "#DC2626",
+        "shadow": "#0D0D0D",
+        "highlight": "#FCA5A5"
+      },
+      "climax": {
+        "primary": "#1A1A2E",
+        "secondary": "#16213E",
+        "accent": "#FFD700",
+        "shadow": "#0A0A0A",
+        "highlight": "#FFF8DC"
+      },
+      "resolution": {
+        "primary": "#2D3748",
+        "secondary": "#4A5568",
+        "accent": "#D4A574",
+        "shadow": "#1A202C",
+        "highlight": "#E2E8F0"
+      }
+    },
+    "character_palettes": {
+      "CHAR_LIN_FENG": {
+        "primary": "#2C3E50",
+        "secondary": "#D4A574",
+        "accent": "#FFD700",
+        "shadow": "#1A1A2E",
+        "highlight": "#F5E6D3"
+      },
+      "CHAR_SU_YAO": {
+        "primary": "#F5F0EB",
+        "secondary": "#C9A96E",
+        "accent": "#8B0000",
+        "shadow": "#1A1A2E",
+        "highlight": "#FFFFFF"
+      }
+    },
+    "color_rules": [
+      "日常场景：去饱和冷色调，颜色偏灰，反映都市的冷漠",
+      "龙脉力量显现时：金色暖光渗入画面",
+      "修炼空间：整体偏暗，金色/青色光为主要光源",
+      "危险/冲突：红色基调增强，阴影更深",
+      "感情戏：暖色调增强，肤色还原温暖",
+      "每个场景的主色调由场景类别和情绪决定",
+      "保持21:9宽银幕的电影感色彩分级"
+    ]
+  },
+
+  "lighting_rules": {
+    "philosophy": "自然主义灯光为主，辅以表现主义灯光。日常场景的光源必须有合理来源（窗户、灯具、街灯）。超自然场景以龙脉金光作为动机光源。",
+    "mood_to_lighting": {
+      "日常": {"type": "natural", "intensity": "medium_key", "color_temp": 5600},
+      "神秘": {"type": "chiaroscuro", "intensity": "low_key", "color_temp": 4500},
+      "紧张": {"type": "split", "intensity": "low_key", "color_temp": 4000},
+      "浪漫": {"type": "rembrandt", "intensity": "medium_key", "color_temp": 3200},
+      "战斗": {"type": "rim", "intensity": "low_key", "color_temp": 5000},
+      "修炼": {"type": "three_point", "intensity": "low_key", "color_temp": 5500}
+    },
+    "supernatural_lighting": "龙脉能量：温暖的金色光晕（色温约4000K），从下方或角色体内发出。光有流动性，非静态。与其他光源形成冷暖对比。",
+    "rules": [
+      "所有光源必须有动机（motivated lighting）",
+      "日常场景使用自然光和实用光源",
+      "超自然场景引入金色龙脉光作为第二光源",
+      "阴影区域保持细节，不要死黑",
+      "使用柔光为主，硬光仅用于强调或冲突场景",
+      "人物面光优先采用伦勃朗或蝴蝶光",
+      "外景优先使用黄金时刻和蓝色时刻的自然光",
+      "雨景/夜景：利用水面反射增加光层次"
+    ]
+  },
+
+  "composition_rules": {
+    "defaults": ["rule_of_thirds", "leading_lines", "depth_layering"],
+    "dialogue_scene": "三分法构图，角色占画面的三分之一到二分之一。双人对白使用过肩镜头或交替特写。保留视线空间（lookspace）。",
+    "action_scene": "使用前景元素增加深度感。对角线构图强化动感。跟随角色运动方向保留画面前方空间。",
+    "cultivation_scene": "中心构图或黄金分割。龙脉能量的流动作为引导线。大量使用负空间（negative space）强调灵力的空灵感。",
+    "rules": [
+      "优先使用三分法和引导线",
+      "人物特写时眼睛应在上三分之一线",
+      "保留视线方向和运动方向的空间",
+      "框架内框架用于偷窥/监视视角",
+      "对称构图仅用于仪式/正式场合",
+      "负空间用于孤独感和灵力流动",
+      "前景虚化增加电影感深度",
+      "每个镜头保持至少3个深度层次"
+    ]
+  },
+
+  "editing_rules": {
+    "pacing_philosophy": "呼吸式节奏。日常场景给足停顿，让观众感受氛围。动作场景加快但不失控。情感场景保持足够时长让观众沉浸。",
+    "average_shot_length": 4.5,
+    "dialogue_cutting": "以对话自然节奏为依据。反应镜头与对白镜头同等重要。使用J-Cut和L-Cut平滑声音过渡。",
+    "action_cutting": "动作方向保持一致（30度规则和180度规则）。动接动。快速剪辑时不失空间连续性。",
+    "transition_preferences": ["cut", "fade_to_black", "dissolve", "match_cut"],
+    "rules": [
+      "默认使用硬切（cut），最自然的过渡",
+      "场景转换使用渐黑（fade to black）",
+      "时间流逝使用叠化（dissolve）",
+      "龙脉/超自然场景使用匹配剪辑连接现实与灵界",
+      "每集开场使用渐显（fade in），结尾使用渐隐（fade out）",
+      "避免花哨的数字转场效果",
+      "剪辑节奏应配合配乐节奏",
+      "每场戏的第一个镜头和最后一个镜头要有设计感"
+    ]
+  },
+
+  "world_tone": {
+    "description": {
+      "zh_CN": "一个隐藏在现代都市表面之下的古老世界。上海的繁华与喧嚣只是表象，地下流淌的龙脉才是这座城市的真正灵魂。故事在都市的冰冷与修真的温热之间摇摆，探讨权力、身份与人性的灰色地带。",
+      "en_US": "An ancient world hidden beneath modern city surfaces. Shanghai's glamour is superficial — the dragon veins flowing underground are its true soul. The story oscillates between urban coldness and cultivation warmth, exploring gray areas of power, identity, and humanity."
+    },
+    "themes": [
+      "现代与传统的冲突与融合",
+      "权力与责任的平衡",
+      "身份认同（普通人与修士）",
+      "城市的灵魂与记忆",
+      "命运与自由意志",
+      "隐藏的真相与选择的代价"
+    ],
+    "atmosphere": "冷峻中透着温暖，现代中藏着古韵。上海既是一个角色，也是一张画布。",
+    "modern_vs_mystical_ratio": 0.6,
+    "rules": [
+      "始终保持世界的真实感——即使是最奇幻的元素也要有现实根基",
+      "龙脉/修真的视觉元素必须与现代都市环境自然融合",
+      "不出现过于夸张的特效和光污染",
+      "情感真实高于视觉奇观",
+      "上海的每个场景都应考虑：如果龙脉存在，它在这里会是什么样？"
+    ]
+  },
+
+  "prompt_rules": {
+    "global_prefix": "Cinematic photography, photorealistic, hyperrealistic, 8K resolution, ARRI Alexa 65, anamorphic lenses, masterful cinematography, natural filmic lighting, cinematic color grading, 21:9 aspect ratio.",
+    "global_suffix": "Photorealistic, hyperdetailed, natural textures, film grain, cinematic atmosphere, professional color grading, DCI-P3 color space.",
+    "global_negative": "anime, cartoon, illustration, 3D render, CGI, digital art, painting, drawing, sketch, cel-shaded, rotoscoped, vector art, pixel art, low poly, game engine, unreal engine, unity, blender, maya render, zbrush, deformed, bad anatomy, extra limbs, poorly drawn, blurry, low resolution, pixelated, JPEG artifacts, noisy, grainy (bad), overexposed, underexposed, watermark, signature, text, UI elements.",
+    "negative_keywords": [
+      "anime", "cartoon", "illustration", "3D render", "CGI", "digital art",
+      "painting", "drawing", "sketch", "cel-shaded", "vector art", "pixel art",
+      "low poly", "game engine", "deformed", "bad anatomy", "extra limbs",
+      "poorly drawn face", "poorly drawn hands", "missing fingers", "fused fingers",
+      "blurry", "low resolution", "pixelated", "JPEG artifacts",
+      "watermark", "signature", "text", "UI",
+      "cyberpunk", "sci-fi", "futuristic (excessive)", "neon (excessive)",
+      "anime eyes", "manga", "anime style", "anime face",
+      "western features (on Chinese characters)", "caucasian",
+      "oversaturated", "HDR tonemapped", "instagram filter",
+      "studio lighting", "flash photography", "snapshot"
+    ],
+    "quality_boosters": [
+      "8K", "hyperdetailed", "sharp focus", "intricate details",
+      "professional lighting", "award-winning cinematography",
+      "ARRI Alexa", "masterful composition", "atmospheric"
+    ],
+    "consistency_tokens": [
+      "consistent character design",
+      "same person",
+      "character continuity",
+      "matching appearance",
+      "consistent facial features"
+    ],
+    "rules": [
+      "所有正向提示词必须以 global_prefix 开头",
+      "所有正向提示词必须以 global_suffix 结尾",
+      "所有反向提示词必须包含所有 negative_keywords",
+      "角色提示词必须包含 consistency_tokens 确保生成一致性",
+      "各组件按 assembly_order 顺序拼接",
+      "使用逗号分隔各提示词组件",
+      "不使用权重语法（如(keyword:1.5)），保持提示词干净",
+      "单个提示词总token数不超过500"
+    ]
+  },
+
+  "metadata": {
+    "created_at": "2026-07-15T00:00:00+08:00",
+    "updated_at": "2026-07-15T00:00:00+08:00",
+    "status": "approved"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://production-bible.local/schemas/audio.schema.json",
+  "title": "音频资产定义",
+  "description": "音频资产——配音、音乐、音效、环境音",
+  "type": "object",
+
+  "properties": {
+    "asset_id": { "$ref": "common.schema.json#/definitions/assetId" },
+    "name": { "$ref": "common.schema.json#/definitions/localizedString" },
+    "version": { "$ref": "common.schema.json#/definitions/version" },
+
+    "category": {
+      "type": "string",
+      "enum": ["voice_profile", "music_track", "sfx", "ambient_loop", "sting", "theme"]
+    },
+
+    "voice_profile": {
+      "type": "object",
+      "description": "仅 category=voice_profile 时使用",
+      "properties": {
+        "character_id": { "$ref": "common.schema.json#/definitions/assetId" },
+        "profile": { "$ref": "common.schema.json#/definitions/voiceProfile" },
+        "sample_lines": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "text": { "$ref": "common.schema.json#/definitions/localizedString" },
+              "emotion": { "type": "string" },
+              "file": { "type": "string", "format": "uri-reference" }
+            },
+            "required": ["text", "emotion"]
+          }
+        }
+      },
+      "required": ["character_id", "profile"]
+    },
+
+    "music": {
+      "type": "object",
+      "description": "仅 category=music_track 时使用",
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": ["opening_theme", "ending_theme", "bgm", "character_theme", "mood_track", "action_track", "mystical_track"]
+        },
+        "mood": { "type": "string" },
+        "tempo_bpm": { "type": "integer", "minimum": 20, "maximum": 300 },
+        "key": { "type": "string" },
+        "instruments": { "type": "array", "items": { "type": "string" } },
+        "description": { "$ref": "common.schema.json#/definitions/localizedString" },
+        "duration_seconds": { "type": "number" },
+        "loopable": { "type": "boolean" },
+        "prompt": { "type": "string", "description": "AI音乐生成提示词" },
+        "file": { "type": "string", "format": "uri-reference" }
+      },
+      "required": ["type", "mood", "prompt"]
+    },
+
+    "sfx": {
+      "type": "object",
+      "description": "仅 category=sfx 时使用",
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": ["impact", "whoosh", "magic", "footstep", "door", "weapon", "ambient", "ui", "transition", "nature", "urban"]
+        },
+        "description": { "$ref": "common.schema.json#/definitions/localizedString" },
+        "prompt": { "type": "string" },
+        "file": { "type": "string", "format": "uri-reference" },
+        "variations": { "type": "integer", "description": "变体数量" }
+      },
+      "required": ["type", "prompt"]
+    },
+
+    "metadata": {
+      "type": "object",
+      "properties": {
+        "created_at": { "type": "string", "format": "date-time" },
+        "updated_at": { "type": "string", "format": "date-time" },
+        "status": { "type": "string", "enum": ["draft", "generated", "approved", "archived"] }
+      }
+    }
+  },
+
+  "required": ["asset_id", "name", "version", "category"],
+  "allOf": [
+    {
+      "if": { "properties": { "category": { "const": "voice_profile" } } },
+      "then": { "required": ["voice_profile"] }
+    },
+    {
+      "if": { "properties": { "category": { "const": "music_track" } } },
+      "then": { "required": ["music"] }
+    },
+    {
+      "if": { "properties": { "category": { "const": "sfx" } } },
+      "then": { "required": ["sfx"] }
+    }
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,136 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://production-bible.local/schemas/location.schema.json",
+  "title": "地点/场景定义",
+  "description": "拍摄地点资产——建筑、自然环境、室内空间等",
+  "type": "object",
+
+  "properties": {
+    "asset_id": { "$ref": "common.schema.json#/definitions/assetId" },
+    "name": { "$ref": "common.schema.json#/definitions/localizedString" },
+    "version": { "$ref": "common.schema.json#/definitions/version" },
+
+    "category": {
+      "type": "string",
+      "enum": ["urban", "rural", "indoor_modern", "indoor_traditional", "indoor_mystical", "natural", "supernatural_realm", "underground", "rooftop", "waterfront", "street", "alley", "rooftop"]
+    },
+
+    "architecture": {
+      "type": "object",
+      "properties": {
+        "style": { "type": "string", "description": "建筑风格：现代摩天楼、老上海弄堂、中式古典、哥特式等" },
+        "era": { "type": "string", "description": "时代背景：2020年代、民国、明清、古代等" },
+        "materials": { "type": "array", "items": { "type": "string" } },
+        "scale": { "type": "string", "enum": ["intimate", "small", "medium", "large", "epic", "vast"] },
+        "description": { "$ref": "common.schema.json#/definitions/localizedString" },
+        "key_features": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "标志性特征列表"
+        }
+      },
+      "required": ["style", "description"]
+    },
+
+    "weather_presets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "preset_id": { "type": "string" },
+          "condition": { "type": "string", "enum": ["clear", "cloudy", "overcast", "rain", "heavy_rain", "drizzle", "fog", "mist", "snow", "storm", "lightning", "windy"] },
+          "prompt_modifier": { "type": "string", "description": "天气对提示词的修改" },
+          "visual_effects": { "type": "array", "items": { "type": "string" } }
+        },
+        "required": ["preset_id", "condition"]
+      }
+    },
+
+    "lighting_presets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "preset_id": { "type": "string" },
+          "time_of_day": { "type": "string", "enum": ["dawn", "sunrise", "morning", "noon", "afternoon", "golden_hour", "sunset", "dusk", "night", "midnight", "blue_hour"] },
+          "setup": { "$ref": "common.schema.json#/definitions/lightingSetup" },
+          "color_temperature": { "type": "integer" },
+          "prompt_modifier": { "type": "string" }
+        },
+        "required": ["preset_id", "time_of_day"]
+      }
+    },
+
+    "mood_presets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "preset_id": { "type": "string" },
+          "mood": { "$ref": "common.schema.json#/definitions/moodDescriptor" },
+          "prompt_modifier": { "type": "string" },
+          "color_grade": { "$ref": "common.schema.json#/definitions/colorPalette" }
+        },
+        "required": ["preset_id", "mood"]
+      }
+    },
+
+    "camera_preferences": {
+      "type": "object",
+      "properties": {
+        "preferred_shots": { "type": "array", "items": { "type": "string" } },
+        "preferred_lenses": { "type": "array", "items": { "type": "string" } },
+        "preferred_movements": { "type": "array", "items": { "type": "string" } },
+        "notes": { "type": "string" }
+      }
+    },
+
+    "soundscape": {
+      "type": "object",
+      "properties": {
+        "ambient": { "type": "array", "items": { "type": "string" }, "description": "环境音描述" },
+        "reverb": { "type": "string", "enum": ["dry", "small_room", "large_room", "hall", "cathedral", "outdoor", "cave", "muffled"] },
+        "audio_prompt": { "type": "string", "description": "音频生成提示词" }
+      }
+    },
+
+    "prompts": {
+      "type": "object",
+      "properties": {
+        "establishing_shot": { "type": "string", "description": "定场镜头提示词" },
+        "wide": { "type": "string" },
+        "medium": { "type": "string" },
+        "close_up": { "type": "string" },
+        "detail": { "type": "string" },
+        "negative": { "type": "string" }
+      },
+      "required": ["establishing_shot", "negative"]
+    },
+
+    "reference_images": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "path": { "type": "string", "format": "uri-reference" },
+          "type": { "type": "string", "enum": ["establishing", "wide", "detail", "lighting_ref", "mood_board", "reference"] }
+        },
+        "required": ["path", "type"]
+      }
+    },
+
+    "tags": { "type": "array", "items": { "type": "string" } },
+
+    "metadata": {
+      "type": "object",
+      "properties": {
+        "created_at": { "type": "string", "format": "date-time" },
+        "updated_at": { "type": "string", "format": "date-time" },
+        "status": { "type": "string", "enum": ["draft", "review", "approved", "archived"] }
+      }
+    }
+  },
+
+  "required": ["asset_id", "name", "version", "category", "architecture", "lighting_presets", "prompts", "tags"],
+  "additionalProperties": false
+}

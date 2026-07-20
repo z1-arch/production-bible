@@ -1,0 +1,106 @@
+{
+  "$schema": "../schemas/costume.schema.json",
+  "asset_id": "COST_SU_YAO_DEFAULT",
+  "name": {
+    "zh_CN": "苏瑶日常装",
+    "en_US": "Su Yao Daily Outfit"
+  },
+  "version": "1.0.0",
+
+  "character_id": "CHAR_SU_YAO",
+
+  "category": "default",
+
+  "season": "autumn",
+
+  "appearance": {
+    "top": "黑色高领羊绒毛衣，极细针织，质地柔软贴肤。高领自然堆叠于颈部，不过分紧绷，呈现优雅的垂褶感。袖子偏长，袖口有极简的拇指洞设计。",
+    "bottom": "黑色阔腿西装裤，高腰设计，垂坠感极佳。面料为混纺羊毛，带有微妙的斜纹纹理。裤长及地，遮住鞋面，走起路来裤脚自然摆动。",
+    "outerwear": "驼色/米色双排扣风衣，经典英伦剪裁，衣长及小腿。面料为埃及棉华达呢，表面有细腻的斜纹和自然光泽。腰带随意系在背后或不系，敞开穿着形成纵向延伸线条。翻领宽大，肩章装饰但不显军装感。",
+    "footwear": "黑色皮质短靴，小方头设计，粗跟约4cm。侧面有弹性嵌片方便穿脱。皮面为哑光小牛皮，日常穿着有自然的折痕和光泽变化。",
+    "accessories": [
+      {
+        "item": "檀木发簪——深褐色老山檀木，简约的素簪造型，尾端有极细的流云纹雕刻",
+        "prop_id": ""
+      },
+      {
+        "item": "古玉腰佩——一块随身三百余年的古玉，以红绳系于腰间。玉质温润，表面有细密包浆，形状为不规则的圆形，直径约5cm，浮雕龙纹与云纹",
+        "prop_id": "PROP_GUARDIAN_JADE"
+      },
+      {
+        "item": "极简银色细腕表，圆形表盘，黑色皮质表带——现代都市伪装的一部分",
+        "prop_id": ""
+      }
+    ],
+    "description": {
+      "zh_CN": "整体造型为简约高级的现代都市女性风格，同时暗藏古典元素。黑、驼、米色的基础色系搭配营造冷静优雅的气质。风衣的纵向线条与阔腿裤的垂坠感拉长身型比例，高领毛衣增加冬季的温暖包裹感。点睛之笔在于古玉腰佩和檀木发簪——这两件唯一的古典配饰将三百年的岁月无声地挂在现代时装上。整体穿搭既符合上海法租界一带高级精品店主的形象，又在细节中透露出不属于这个时空的神秘感。",
+      "en_US": "Overall minimalist high-end modern urban style with hidden classical elements. The base palette of black, camel, and beige creates a cool, elegant temperament. The trench coat's vertical lines and the wide-leg trousers' drape elongate the silhouette, while the turtleneck adds a sense of warm enclosure. The focal points are the ancient jade waist pendant and sandalwood hairpin — the only classical accessories, silently hanging three centuries of history on a modern outfit. The look fits the image of a high-end boutique owner in Shanghai's French Concession area, while the details betray a mystique that does not belong to this era."
+    }
+  },
+
+  "materials": [
+    "埃及棉华达呢（风衣面料）",
+    "羊绒/山羊绒（毛衣）",
+    "混纺羊毛（阔腿裤）",
+    "小牛皮（短靴）",
+    "老山檀木（发簪）",
+    "古玉（腰佩）",
+    "红丝绳（腰佩系绳）",
+    "不锈钢/皮革（腕表）"
+  ],
+
+  "colors": {
+    "primary": "#1A1A1A",
+    "secondary": "#C4A882",
+    "accent": "#8B0000",
+    "shadow": "#0D0D0D",
+    "highlight": "#F5F0E8"
+  },
+
+  "style_influence": "现代极简高级风（Minimalist High-End），参考 Lemaire / The Row 的极简剪裁，糅合中国传统汉服元素（玉饰、檀木簪、红色系绳），呈现现代都市外壳下的古典灵魂",
+
+  "prompts": {
+    "positive": "Full body shot of a young Chinese woman appearing 22 years old, 168cm tall, petite elegant build, East Asian with porcelain-white cool-toned skin, amber-colored upturned phoenix eyes. Waist-length raven-black straight hair styled in a low ponytail secured with a simple dark brown sandalwood hairpin, a few loose strands framing the face. Wearing a minimalist high-end modern outfit: a camel beige double-breasted trench coat in Egyptian cotton gabardine with subtle diagonal twill texture and natural luster, wide lapels, the coat worn open to create elongating vertical lines, length reaching mid-calf. Underneath: a black fine-knit cashmere turtleneck sweater, the high collar softly draped and stacking naturally at the neck, sleeves slightly long with thumbhole cuffs. Black high-waisted wide-leg tailored trousers in blended wool with subtle twill texture, excellent drape, full length pooling slightly over the shoes. Black leather ankle boots in matte calfskin, square toe, block heel approximately 4cm, elastic side panels. A piece of ancient celadon jade with dragon and cloud relief carving, approximately 5cm diameter irregular round shape, tied at the waist with a thin red silk cord — the jade has a warm patina from three centuries of wear. A minimalist silver watch with a round face and black leather strap on the left wrist. Studio lighting setup: three-point lighting with soft key at 45 degrees, subtle fill, and delicate rim light to define silhouette. Full body standing pose, poised and elegant, one hand gently resting near the waist jade pendant. Shot on Arri Alexa LF, 35mm lens at f/4, full body in frame, photorealistic, high detail on fabric textures — distinguish between the cotton gabardine twill, cashmere knit, and wool drape, film grain, neutral color grading. Clean product-photography lighting for costume reference.",
+    "negative": "anime, manga, cartoon, 3D render, CGI, illustration, drawing, painting, sketch, stylized, cel-shaded, video game character, chibi, deformed, bad anatomy, cropped, out of frame, watermark, text, logo, blurry, low resolution, overexposed, oversaturated, unrealistic clothing physics, floating accessories, incorrect fabric draping, western model, non-Asian face, casual streetwear, sportswear, logos, branding, graphic prints, modern hair accessories, plastic jewelry, heavy makeup, high heels, mini skirt, bright colors, revealing clothing",
+    "detail_prompt": "Macro detail shots of costume elements, photorealistic, cinematic. Close-up of the ancient jade waist pendant — pale celadon green jade with visible natural veining and warm surface patina, dragon and cloud motifs in relief carving, threaded on a hand-braided red silk cord with traditional knotting. Close-up of the sandalwood hairpin — dark brown aged sandalwood with fine flowing-cloud carving at the tail end, natural wood grain visible. Close-up of the trench coat fabric — Egyptian cotton gabardine, tight twill weave, subtle surface sheen. Close-up of the cashmere turtleneck knit texture — extremely fine gauge knit, soft fuzzy halo of premium cashmere fibers. Close-up of the leather boot — matte calfskin with natural creasing at the ankle, subtle grain texture. All shot on Arri Alexa LF with 100mm macro lens at f/5.6, soft diffused lighting, neutral gray background. Photorealistic fabric and material texture, thread-level detail, 8K resolution."
+  },
+
+  "reference_images": [
+    {
+      "path": "assets/costumes/su_yao_default/front_v1.png",
+      "type": "front",
+      "description": "苏瑶日常装——正面全身"
+    },
+    {
+      "path": "assets/costumes/su_yao_default/back_v1.png",
+      "type": "back",
+      "description": "苏瑶日常装——背面全身"
+    },
+    {
+      "path": "assets/costumes/su_yao_default/side_v1.png",
+      "type": "side",
+      "description": "苏瑶日常装——侧面全身"
+    },
+    {
+      "path": "assets/costumes/su_yao_default/detail_jade_v1.png",
+      "type": "detail",
+      "description": "古玉腰佩特写"
+    },
+    {
+      "path": "assets/costumes/su_yao_default/detail_hairpin_v1.png",
+      "type": "detail",
+      "description": "檀木发簪特写"
+    },
+    {
+      "path": "assets/costumes/su_yao_default/fabric_swatch_v1.png",
+      "type": "fabric_swatch",
+      "description": "面料色卡参考——棉华达呢、羊绒、羊毛、小牛皮"
+    }
+  ],
+
+  "metadata": {
+    "created_at": "2026-07-15T00:00:00+08:00",
+    "updated_at": "2026-07-15T00:00:00+08:00",
+    "status": "draft"
+  }
+}

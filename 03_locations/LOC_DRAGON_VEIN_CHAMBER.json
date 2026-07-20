@@ -1,0 +1,128 @@
+{
+  "asset_id": "LOC_DRAGON_VEIN_CHAMBER",
+  "name": {
+    "zh_CN": "龙脉密室",
+    "en_US": "Dragon Vein Chamber"
+  },
+  "version": "1.0.0",
+
+  "category": "supernatural_realm",
+
+  "architecture": {
+    "style": "远古中式地宫 + 自然岩洞 + 能量结晶",
+    "era": "远古（建造时间不可考）",
+    "materials": ["青石", "玉石", "能量结晶", "青铜", "金纹铭文"],
+    "scale": "epic",
+    "description": {
+      "zh_CN": "位于上海地底深处的龙脉能量枢纽。巨大天然岩洞被远古修士改造为仪式空间。洞壁镶嵌着散发金色微光的龙脉结晶。地面上有巨大的圆形铭文法阵，周围立着八根青铜柱，每根柱上盘旋着龙形浮雕。中央有一座玉石祭坛，是龙脉能量的汇聚点。空气中有可见的金色能量粒子漂浮移动，如同水中的金粉。",
+      "en_US": "Deep beneath Shanghai, a dragon vein energy hub. A vast natural cavern converted by ancient cultivators into a ritual space. Walls embedded with golden-glowing dragon vein crystals. Massive circular inscription array on the floor, surrounded by eight bronze pillars with dragon reliefs. A jade altar at the center, focal point of dragon vein energy. Visible golden energy particles float through the air like gold dust in water."
+    },
+    "key_features": [
+      "八根青铜龙柱",
+      "中央玉石祭坛",
+      "地面铭文法阵（发光时显现金色纹路）",
+      "洞壁龙脉结晶（散发金色脉冲光）",
+      "漂浮的金色能量粒子",
+      "暗河水流声",
+      "地下空间的巨大尺度感"
+    ]
+  },
+
+  "weather_presets": [
+    {
+      "preset_id": "stable_energy",
+      "condition": "clear",
+      "prompt_modifier": "Stable golden energy flow, crystals glowing steady warm light, calm atmosphere, energy particles floating gently like suspended gold dust",
+      "visual_effects": ["floating_particles", "steady_glow", "calm_atmosphere"]
+    },
+    {
+      "preset_id": "energy_surge",
+      "condition": "storm",
+      "prompt_modifier": "Dragon vein energy surging violently, crystals pulsing with intense golden light, energy waves rippling through air, particles swirling in vortex patterns, bright flashes illuminating chamber, dramatic shadows",
+      "visual_effects": ["energy_vortex", "pulsing_light", "particle_storm", "light_flashes"]
+    }
+  ],
+
+  "lighting_presets": [
+    {
+      "preset_id": "chamber_calm",
+      "time_of_day": "night",
+      "setup": {
+        "type": "practical",
+        "intensity": "low_key",
+        "color_temperature": 4000,
+        "direction": "bottom",
+        "hardness": "diffused"
+      },
+      "prompt_modifier": "Warm golden glow emanating from crystals and floor inscriptions, soft ambient light, light rays filtering through energy particles, dark shadows in upper cave areas creating depth and scale"
+    },
+    {
+      "preset_id": "chamber_awakening",
+      "time_of_day": "night",
+      "setup": {
+        "type": "practical",
+        "intensity": "medium_key",
+        "color_temperature": 3500,
+        "direction": "bottom",
+        "hardness": "mixed"
+      },
+      "prompt_modifier": "Intensifying golden light, floor inscriptions blazing bright gold, crystals pulsing rhythmically, light rays becoming defined beams through particle clouds, dramatic upward lighting on character faces, long shadows stretching upward"
+    }
+  ],
+
+  "mood_presets": [
+    {
+      "preset_id": "ancient_power",
+      "mood": {
+        "primary": "敬畏与震撼",
+        "secondary": "古老神秘",
+        "intensity": 8,
+        "color_grade": {
+          "primary": "#1A1A2E",
+          "secondary": "#B8860B",
+          "accent": "#FFD700",
+          "shadow": "#0A0A0A",
+          "highlight": "#FFF8DC"
+        }
+      },
+      "prompt_modifier": "Awe-inspiring ancient power, overwhelming sense of history, sacred and majestic, something beyond human comprehension"
+    }
+  ],
+
+  "camera_preferences": {
+    "preferred_shots": ["extreme_wide", "wide", "low_angle", "dolly_in"],
+    "preferred_lenses": ["14mm", "18mm", "24mm"],
+    "preferred_movements": ["dolly_in", "crane_up", "steadicam"],
+    "notes": "使用超广角强调空间尺度，低角度仰拍强化庄严感，缓推增加揭示感。"
+  },
+
+  "soundscape": {
+    "ambient": ["低频能量共鸣", "地下暗河水流", "结晶体的轻微嗡鸣", "滴水回声", "空气流动的深沉低音"],
+    "reverb": "cathedral",
+    "audio_prompt": "Deep underground chamber rumble, low frequency dragon vein energy resonance, distant underground water flow, crystal humming at 40Hz, water droplets echoing, vast cave acoustics, deep bass drone"
+  },
+
+  "prompts": {
+    "establishing_shot": "Epic establishing shot of vast underground dragon vein chamber beneath Shanghai, ancient bronze pillars with dragon reliefs circling a jade altar platform, floor covered in glowing golden inscription patterns, crystals embedded in cave walls pulsing with warm light, golden energy particles floating through the air like suspended gold dust, dark cave ceiling stretching into darkness, underground river reflecting golden light",
+    "wide": "Wide shot of dragon vein chamber interior, eight bronze dragon pillars visible, central jade altar glowing, energy particles in air creating volumetric light rays, vast cave scale emphasized by small figure in distance",
+    "medium": "Medium shot near jade altar, bronze pillar with dragon relief in foreground, golden inscriptions glowing on stone floor, energy particles drifting past lens",
+    "close_up": "Close-up of dragon vein crystal embedded in cave wall, internal golden light pulsing slowly, intricate natural patterns, warm glow illuminating surrounding rock texture",
+    "detail": "Extreme close-up of bronze pillar dragon relief, ancient craftsmanship details, patinated bronze texture, golden energy reflection in metal surface, shallow depth of field",
+    "negative": "sci-fi laboratory, futuristic technology, neon lights, fluorescent lighting, modern architecture, concrete walls, industrial pipes, anime, cartoon, illustration"
+  },
+
+  "reference_images": [
+    {
+      "path": "assets/references/locations/ref_dragon_chamber_01.png",
+      "type": "establishing"
+    }
+  ],
+
+  "tags": ["龙脉", "地下", "修炼", "远古", "密室", "祭坛", "超自然空间"],
+
+  "metadata": {
+    "created_at": "2026-07-15T00:00:00+08:00",
+    "updated_at": "2026-07-15T00:00:00+08:00",
+    "status": "approved"
+  }
+}

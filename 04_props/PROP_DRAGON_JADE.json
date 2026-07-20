@@ -1,0 +1,84 @@
+{
+  "asset_id": "PROP_DRAGON_JADE",
+  "name": {
+    "zh_CN": "龙脉古玉（龙玉）",
+    "en_US": "Dragon Vein Ancient Jade (Dragon Jade)"
+  },
+  "version": "1.0.0",
+
+  "category": "artifact",
+  "rarity": "mythic",
+
+  "appearance": {
+    "size": "直径约3厘米的圆形玉环，厚约0.5厘米",
+    "weight": "比外观看起来更有分量，触感温润",
+    "shape": "正圆形玉环，截面为扁圆形。外圈光滑，内圈有精细的龙纹浮雕。玉质通透，内部可见金丝般的纹理流动。",
+    "material": ["和田白玉", "龙脉能量结晶（内部金丝）"],
+    "color": "乳白中泛着微弱的暖金色。被激活时，内部金丝发光，玉环整体变为暖金色。",
+    "description": {
+      "zh_CN": "一枚古朴的白玉指环。外表温润如常玉，但内圈刻有精细的古篆铭文和龙鳞纹。玉质通透，对光观察可见内部流动的金色丝状纹理——这是被封存的龙脉能量。在龙脉附近或佩戴者运功时，玉环会发出温热的金色光芒，古篆文字浮现于表面。它以指环的形式被佩戴在林风的右手食指上。",
+      "en_US": "An ancient white jade ring. Appears as a warm, smooth jade ring externally, but the inner band is carved with fine ancient seal script and dragon scale patterns. The jade is translucent — held to light, golden thread-like veins flow within, sealed dragon vein energy. Near dragon veins or when the wearer channels power, it glows with warm golden light and ancient characters appear on its surface. Worn as a ring on Lin Feng's right index finger."
+    },
+    "distinctive_marks": [
+      "内圈古篆铭文",
+      "内部流动的金色龙脉能量",
+      "激活时浮现的发光文字",
+      "玉质内部的金丝纹理"
+    ]
+  },
+
+  "lore": {
+    "origin": {
+      "zh_CN": "由上古龙脉守护者以龙脉核心能量凝结而成。玉料取自昆仑山脉深处的灵玉矿脉，由第一代守护者在龙脉枢纽中炼制365天而成。",
+      "en_US": "Forged by the first Dragon Vein Guardian from core dragon vein energy. Jade sourced from deep spiritual jade veins in the Kunlun Mountains. Refined over 365 days within the dragon vein nexus."
+    },
+    "history": {
+      "zh_CN": "自上古时代起，龙玉就是龙脉守护者的信物和法器。它曾属于上海地区历代守护者，在战乱和城市变迁中多次易手。最近一位持有者在五年前神秘失踪（正是林风的前世/前身）。龙玉在丢失数年后，在林风返回上海时神秘地重新出现。",
+      "en_US": "Since ancient times, the Dragon Jade has been the token and instrument of Dragon Vein Guardians. It has passed through every guardian of the Shanghai region, changing hands through wars and urban transformations. The last holder mysteriously disappeared five years ago. After years lost, it mysteriously reappeared when Lu Chen returned to Shanghai."
+    },
+    "significance": {
+      "zh_CN": "龙玉是龙脉能量的钥匙和调节器。它允许持有者感知、引导和控制龙脉能量。没有龙玉，龙脉之力会狂暴失控。它也是守护者身份的证明。",
+      "en_US": "The Dragon Jade is the key and regulator of dragon vein energy. It allows the holder to sense, channel, and control dragon vein power. Without it, dragon vein energy becomes wild and uncontrollable. It is also the proof of Guardian identity."
+    },
+    "previous_owners": [
+      {
+        "character_id": "CHAR_LIN_FENG",
+        "period": "现在",
+        "relationship": "现任持有者"
+      }
+    ],
+    "mystical_properties": [
+      "感知龙脉能量的流动和异常",
+      "调节和控制龙脉能量输出",
+      "存储少量龙脉能量供紧急使用",
+      "与其他龙脉法器产生共鸣",
+      "在持有者遇到致命危险时自动激活防护",
+      "记录历代守护者残留的意识碎片"
+    ]
+  },
+
+  "current_owner": "CHAR_LIN_FENG",
+
+  "prompts": {
+    "hero_shot": "Product shot of an ancient Chinese white jade ring on black silk, warm translucent jade with visible golden thread-like veins flowing within, fine dragon scale carvings on inner band, ancient seal script barely visible, subtle golden glow from within the jade, cinematic lighting with soft key light, 85mm macro lens, shallow depth of field, photorealistic, hyperdetailed material rendering, 8K",
+    "close_up": "Extreme close-up of jade ring on a man's index finger, warm golden light beginning to glow from within the jade, ancient characters emerging on the surface, golden veins inside the jade pulsing like a heartbeat, skin texture and jade texture in sharp contrast, 105mm macro lens, f/2.8, shallow depth of field, rim light catching the jade's edge",
+    "in_use": "The jade ring activating on the wearer's hand, bright golden light radiating from the ring, ancient seal script characters floating in the air around it, golden energy tendrils extending from the ring into the surroundings, the wearer's hand partially illuminated by the warm glow, dramatic low-key lighting, energy particles swirling",
+    "animation": "Jade ring activation sequence: subtle internal glow → golden veins brighten → surface characters illuminate → energy tendrils extend outward → full golden radiance with floating ancient text. Smooth, organic energy flow, not mechanical. Gold particles spiral outward. Transition from dormant jade to awakened artifact.",
+    "negative": "plastic texture, glass ring, modern jewelry, diamond, silver, gold metal setting, neon glow, sci-fi hologram, digital interface, LED, glowing circuit board, anime magic effects, cartoon sparkles"
+  },
+
+  "reference_images": [
+    {
+      "path": "assets/references/props/ref_dragon_jade_01.png",
+      "type": "hero"
+    }
+  ],
+
+  "tags": ["龙玉", "法宝", "核心道具", "龙脉", "指环", "上古法器", "守护者信物"],
+
+  "metadata": {
+    "created_at": "2026-07-15T00:00:00+08:00",
+    "updated_at": "2026-07-15T00:00:00+08:00",
+    "status": "approved"
+  }
+}

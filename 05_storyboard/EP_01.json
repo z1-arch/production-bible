@@ -1,0 +1,756 @@
+{
+  "episode_id": "EP_01",
+  "title": {
+    "zh_CN": "归来",
+    "en_US": "The Return"
+  },
+  "version": "1.0.0",
+
+  "meta": {
+    "season": 1,
+    "episode_number": 1,
+    "total_scenes": 3,
+    "total_shots": 10,
+    "estimated_duration_minutes": 3.5,
+    "genre_tags": ["都市奇幻", "悬疑", "修真"],
+    "synopsis": {
+      "zh_CN": "林风在失踪五年后回到上海。在外滩的暮色中，他发现自己能看见常人无法看见的东西——金色的能量在城市地下流动。回到旧公寓后，一枚古玉戒指神秘出现。当他触碰戒指的瞬间，隐藏在现代都市下的修真世界向他揭开了第一层面纱。",
+      "en_US": "Lin Feng returns to Shanghai after five years missing. In the twilight at the Bund, he discovers he can see things others cannot — golden energy flowing beneath the city. Back at his old apartment, an ancient jade ring mysteriously appears. When he touches it, the hidden cultivation world beneath modern Shanghai reveals its first layer."
+    },
+    "prev_episode": null,
+    "next_episode": "EP_02",
+    "status": "storyboarded"
+  },
+
+  "script": {
+    "path": "05_storyboard/EP_01/EP_01_script.md",
+    "format": "fountain",
+    "version": "1.0.0"
+  },
+
+  "scenes": [
+    {
+      "scene_id": "EP01_SC01",
+      "scene_number": 1,
+      "title": {
+        "zh_CN": "外滩·暮色归来",
+        "en_US": "The Bund — Twilight Return"
+      },
+
+      "location": {
+        "asset_id": "LOC_SHANGHAI_BUND",
+        "version": "1.0.0"
+      },
+
+      "time": {
+        "time_of_day": "twilight",
+        "weather": "clear",
+        "is_flashback": false,
+        "is_dream": false,
+        "narrative_time": "现代，五月初，傍晚六点半"
+      },
+
+      "mood": {
+        "primary": "神秘而忧伤",
+        "secondary": "隐隐的预感",
+        "intensity": 6,
+        "color_grade": {
+          "primary": "#2C3E50",
+          "secondary": "#D4A574",
+          "accent": "#FFD700",
+          "shadow": "#1A1A2E",
+          "highlight": "#F5E6D3"
+        }
+      },
+
+      "characters_in_scene": [
+        {
+          "character_id": "CHAR_LIN_FENG",
+          "costume_id": "COST_LIN_FENG_DEFAULT",
+          "status": "清醒，逐渐感知到龙脉"
+        }
+      ],
+
+      "shots": [
+        {
+          "shot_id": "EP01_SC01_SHOT_01",
+          "shot_number": 1,
+          "duration_seconds": 8.0,
+
+          "camera": {
+            "type": "aerial",
+            "angle": "birds_eye",
+            "lens": "24mm f/5.6",
+            "movement": "crane_down",
+            "composition": "golden_ratio"
+          },
+
+          "lighting": {
+            "preset_id": "golden_hour_warm",
+            "custom_override": null
+          },
+
+          "focus_character": "CHAR_LIN_FENG",
+
+          "action": {
+            "zh_CN": "航拍视角俯瞰外滩全景，黄浦江S弯在暮色中蜿蜒。镜头缓慢下降，从整个城市天际线逐渐聚焦到外滩步道上的一个孤独身影——林风。",
+            "en_US": "Aerial view of the Bund at twilight, Huangpu River's S-curve below. Camera slowly descends from the full city skyline, gradually focusing on a lone figure on the Bund promenade — Lin Feng."
+          },
+          "emotion": "壮阔、孤独、命运感",
+
+          "dialogue": null,
+
+          "props_in_shot": [],
+
+          "generated_prompts": {
+            "image": null,
+            "video": null,
+            "image_negative": null,
+            "video_negative": null,
+            "generated_at": null,
+            "generator_version": null
+          },
+
+          "transition_from": {"type": "fade_in", "duration_frames": 24},
+          "transition_to": {"type": "cut", "duration_frames": 0},
+
+          "audio": {
+            "music": null,
+            "sfx": [],
+            "ambient": "江风声、远处船只汽笛、城市低鸣"
+          }
+        },
+        {
+          "shot_id": "EP01_SC01_SHOT_02",
+          "shot_number": 2,
+          "duration_seconds": 5.0,
+
+          "camera": {
+            "type": "medium",
+            "angle": "eye_level",
+            "lens": "50mm f/2.8",
+            "movement": "dolly_in",
+            "composition": "rule_of_thirds"
+          },
+
+          "lighting": {
+            "preset_id": "golden_hour_warm",
+            "custom_override": null
+          },
+
+          "focus_character": "CHAR_LIN_FENG",
+
+          "action": {
+            "zh_CN": "林风站在防汛墙边，望着对岸的浦东天际线。他的眼神空洞而遥远。右手无意识地摸着食指——那里本该有一枚戒指，但现在空无一物。他的手指在空处停住，似乎自己也意识到这个习惯动作。",
+            "en_US": "Lin Feng stands at the flood wall, looking across at Pudong skyline. His eyes are distant. His right hand unconsciously touches his index finger — where a ring should be, now empty. His fingers pause at the empty spot, as if he himself notices the habitual gesture."
+          },
+          "emotion": "茫然、若有所失",
+
+          "dialogue": null,
+
+          "props_in_shot": [],
+
+          "generated_prompts": {
+            "image": null,
+            "video": null,
+            "image_negative": null,
+            "video_negative": null,
+            "generated_at": null,
+            "generator_version": null
+          },
+
+          "transition_from": {"type": "cut", "duration_frames": 0},
+          "transition_to": {"type": "cut", "duration_frames": 0},
+
+          "audio": {
+            "music": null,
+            "sfx": [],
+            "ambient": "江水声增强"
+          }
+        },
+        {
+          "shot_id": "EP01_SC01_SHOT_03",
+          "shot_number": 3,
+          "duration_seconds": 6.0,
+
+          "camera": {
+            "type": "close_up",
+            "angle": "eye_level",
+            "lens": "85mm f/1.4",
+            "movement": "static",
+            "composition": "centered"
+          },
+
+          "lighting": {
+            "preset_id": "golden_hour_warm",
+            "custom_override": {
+              "type": "rembrandt",
+              "intensity": "low_key",
+              "color_temperature": 4000,
+              "direction": "side",
+              "hardness": "soft"
+            }
+          },
+
+          "focus_character": "CHAR_LIN_FENG",
+
+          "action": {
+            "zh_CN": "林风的眼睛特写。他的瞳孔突然微微收缩——在暮色的金色光线中，他看到了什么。瞳孔深处，一抹极淡的金色光芒掠过，如同水下隐藏的闪电。他的表情从茫然变为困惑。",
+            "en_US": "Close-up of Lin Feng's eyes. His pupils suddenly contract — in the golden twilight, he sees something. Deep in his pupils, a faint golden glint flashes like hidden lightning underwater. His expression shifts from blankness to confusion."
+          },
+          "emotion": "困惑、被触动",
+
+          "dialogue": null,
+
+          "props_in_shot": [],
+
+          "generated_prompts": {
+            "image": null,
+            "video": null,
+            "image_negative": null,
+            "video_negative": null,
+            "generated_at": null,
+            "generator_version": null
+          },
+
+          "transition_from": {"type": "cut", "duration_frames": 0},
+          "transition_to": {"type": "cut", "duration_frames": 0},
+
+          "audio": {
+            "music": null,
+            "sfx": [
+              {
+                "sfx_id": null,
+                "timing": "瞳孔收缩时——低频嗡鸣声（40Hz，龙脉能量音效）1秒"
+              }
+            ],
+            "ambient": "环境音短暂压低"
+          }
+        },
+        {
+          "shot_id": "EP01_SC01_SHOT_04",
+          "shot_number": 4,
+          "duration_seconds": 5.0,
+
+          "camera": {
+            "type": "pov",
+            "angle": "eye_level",
+            "lens": "35mm f/2.0",
+            "movement": "static",
+            "composition": "dynamic"
+          },
+
+          "lighting": {
+            "preset_id": "golden_hour_warm",
+            "custom_override": null
+          },
+
+          "focus_character": "CHAR_LIN_FENG",
+
+          "action": {
+            "zh_CN": "林风的主观视角。原本正常的城市景观产生了微妙的变化——黄浦江水面之下，隐约可见脉络般流动的金色光线，如同城市的血管系统。这些光线转瞬即逝，当他眨眼时，一切又恢复原样。",
+            "en_US": "Lin Feng's POV. The normal cityscape shifts subtly — beneath the Huangpu River's surface, faint vein-like golden light flows, like a vascular system of the city. These lights are ephemeral — when he blinks, everything returns to normal."
+          },
+          "emotion": "震撼、难以置信",
+
+          "dialogue": null,
+
+          "props_in_shot": [],
+
+          "generated_prompts": {
+            "image": null,
+            "video": null,
+            "image_negative": null,
+            "video_negative": null,
+            "generated_at": null,
+            "generator_version": null
+          },
+
+          "transition_from": {"type": "cut", "duration_frames": 0},
+          "transition_to": {"type": "fade_to_black", "duration_frames": 24},
+
+          "audio": {
+            "music": null,
+            "sfx": [
+              {
+                "sfx_id": null,
+                "timing": "金色光线出现时——深沉的龙吟声（经过处理的低频合成音），伴随能量脉冲音"
+              }
+            ],
+            "ambient": "一切环境音压至极低"
+          }
+        }
+      ]
+    },
+    {
+      "scene_id": "EP01_SC02",
+      "scene_number": 2,
+      "title": {
+        "zh_CN": "旧公寓·遗物",
+        "en_US": "Old Apartment — The Keepsake"
+      },
+
+      "location": {
+        "asset_id": "LOC_LIN_FENG_APARTMENT",
+        "version": "1.0.0"
+      },
+
+      "time": {
+        "time_of_day": "night",
+        "weather": "clear",
+        "is_flashback": false,
+        "is_dream": false,
+        "narrative_time": "同一天，深夜十一点"
+      },
+
+      "mood": {
+        "primary": "压抑的熟悉感",
+        "secondary": "不安与期待",
+        "intensity": 7,
+        "color_grade": {
+          "primary": "#1A202C",
+          "secondary": "#4A5568",
+          "accent": "#C9A96E",
+          "shadow": "#0D1117",
+          "highlight": "#E2E8F0"
+        }
+      },
+
+      "characters_in_scene": [
+        {
+          "character_id": "CHAR_LIN_FENG",
+          "costume_id": "COST_LIN_FENG_DEFAULT",
+          "status": "疲惫、被白天的异象困扰"
+        }
+      ],
+
+      "shots": [
+        {
+          "shot_id": "EP01_SC02_SHOT_01",
+          "shot_number": 5,
+          "duration_seconds": 4.0,
+
+          "camera": {
+            "type": "wide",
+            "angle": "low_angle",
+            "lens": "24mm f/4.0",
+            "movement": "static",
+            "composition": "frame_within_frame"
+          },
+
+          "lighting": {
+            "preset_id": null,
+            "custom_override": {
+              "type": "practical",
+              "intensity": "low_key",
+              "color_temperature": 3200,
+              "direction": "front",
+              "hardness": "mixed"
+            }
+          },
+
+          "focus_character": "CHAR_LIN_FENG",
+
+          "action": {
+            "zh_CN": "老式公寓楼道。林风站在公寓门前，昏黄的楼道灯光从侧面打来。他迟疑了一下，掏出钥匙——钥匙仍然能用。门缓缓打开，室内的黑暗与过道的灯光形成强烈的明暗交界。",
+            "en_US": "Old apartment building hallway. Lin Feng stands at his apartment door, dim hallway light from the side. He hesitates, takes out a key — it still works. The door opens slowly, darkness inside contrasting sharply with the hallway light."
+          },
+          "emotion": "紧张、近乡情怯",
+
+          "dialogue": null,
+
+          "props_in_shot": [],
+
+          "generated_prompts": {
+            "image": null,
+            "video": null,
+            "image_negative": null,
+            "video_negative": null,
+            "generated_at": null,
+            "generator_version": null
+          },
+
+          "transition_from": {"type": "cut", "duration_frames": 0},
+          "transition_to": {"type": "cut", "duration_frames": 0},
+
+          "audio": {
+            "music": null,
+            "sfx": [
+              {
+                "sfx_id": null,
+                "timing": "钥匙插入锁孔——金属碰撞声"
+              },
+              {
+                "sfx_id": null,
+                "timing": "门缓缓打开——老旧铰链的吱呀声"
+              }
+            ],
+            "ambient": "老旧公寓楼道的环境音、远处电梯运行声"
+          }
+        },
+        {
+          "shot_id": "EP01_SC02_SHOT_02",
+          "shot_number": 6,
+          "duration_seconds": 6.0,
+
+          "camera": {
+            "type": "medium",
+            "angle": "eye_level",
+            "lens": "35mm f/2.0",
+            "movement": "steadicam",
+            "composition": "leading_lines"
+          },
+
+          "lighting": {
+            "preset_id": null,
+            "custom_override": {
+              "type": "practical",
+              "intensity": "low_key",
+              "color_temperature": 3200,
+              "direction": "front",
+              "hardness": "mixed"
+            }
+          },
+
+          "focus_character": "CHAR_LIN_FENG",
+
+          "action": {
+            "zh_CN": "林风走进公寓。房间内覆盖着灰尘，但一切保持着他离开时的样子。月光透过窗帘的缝隙照进来，在地面上画出苍白的条纹。他走到书桌前，手指轻触灰尘覆盖的桌面。然后他看到了它——一枚白玉指环静静地放在桌子正中央，周围没有任何灰尘，仿佛刚刚放在那里。",
+            "en_US": "Lin Feng enters the apartment. Everything is covered in dust but unchanged since he left. Moonlight through curtain gaps paints pale stripes on the floor. He walks to the desk, fingers touching the dusty surface. Then he sees it — a white jade ring sitting in the center of the desk, no dust around it, as if just placed there."
+          },
+          "emotion": "怀念、困惑、被牵引",
+
+          "dialogue": null,
+
+          "props_in_shot": [
+            {
+              "prop_id": "PROP_DRAGON_JADE",
+              "state": "静止，内部有极微弱的金色脉动"
+            }
+          ],
+
+          "generated_prompts": {
+            "image": null,
+            "video": null,
+            "image_negative": null,
+            "video_negative": null,
+            "generated_at": null,
+            "generator_version": null
+          },
+
+          "transition_from": {"type": "cut", "duration_frames": 0},
+          "transition_to": {"type": "cut", "duration_frames": 0},
+
+          "audio": {
+            "music": null,
+            "sfx": [
+              {
+                "sfx_id": null,
+                "timing": "发现玉环时——极轻微的高频嗡鸣（12kHz），持续2秒"
+              }
+            ],
+            "ambient": "安静的房间、窗外远处城市声、钟表走动的滴答声"
+          }
+        },
+        {
+          "shot_id": "EP01_SC02_SHOT_03",
+          "shot_number": 7,
+          "duration_seconds": 4.0,
+
+          "camera": {
+            "type": "extreme_close",
+            "angle": "birds_eye",
+            "lens": "105mm f/2.8",
+            "movement": "dolly_in",
+            "composition": "centered"
+          },
+
+          "lighting": {
+            "preset_id": null,
+            "custom_override": {
+              "type": "rim",
+              "intensity": "low_key",
+              "color_temperature": 4000,
+              "direction": "back",
+              "hardness": "soft"
+            }
+          },
+
+          "focus_character": null,
+
+          "action": {
+            "zh_CN": "玉环的特写。镜头极缓地向玉环推进。月光在玉环的边缘形成一圈冷色的轮廓光。玉环内部，金丝般的纹理开始慢慢亮起，如同被唤醒的心跳。",
+            "en_US": "Extreme close-up of the jade ring. Camera slowly pushes in. Moonlight creates a cool rim light on the ring's edge. Inside, golden thread-like veins begin slowly brightening, like an awakening heartbeat."
+          },
+          "emotion": "神秘、庄严、被吸引",
+
+          "dialogue": null,
+
+          "props_in_shot": [
+            {
+              "prop_id": "PROP_DRAGON_JADE",
+              "state": "激活中——内部金丝开始脉动发光"
+            }
+          ],
+
+          "generated_prompts": {
+            "image": null,
+            "video": null,
+            "image_negative": null,
+            "video_negative": null,
+            "generated_at": null,
+            "generator_version": null
+          },
+
+          "transition_from": {"type": "cut", "duration_frames": 0},
+          "transition_to": {"type": "cut", "duration_frames": 0},
+
+          "audio": {
+            "music": null,
+            "sfx": [
+              {
+                "sfx_id": null,
+                "timing": "金丝亮起时——深沉的龙脉嗡鸣渐强，加入高频泛音，形成不和谐的美丽和声"
+              }
+            ],
+            "ambient": "极度安静，一切外部声音被压低"
+          }
+        },
+        {
+          "shot_id": "EP01_SC02_SHOT_04",
+          "shot_number": 8,
+          "duration_seconds": 3.0,
+
+          "camera": {
+            "type": "close_up",
+            "angle": "eye_level",
+            "lens": "85mm f/1.4",
+            "movement": "static",
+            "composition": "rule_of_thirds"
+          },
+
+          "lighting": {
+            "preset_id": null,
+            "custom_override": {
+              "type": "practical",
+              "intensity": "low_key",
+              "color_temperature": 4000,
+              "direction": "bottom",
+              "hardness": "diffused"
+            }
+          },
+
+          "focus_character": "CHAR_LIN_FENG",
+
+          "action": {
+            "zh_CN": "林风的手缓缓伸向玉环。手指在玉环上方悬停了一秒。玉环的光芒脉动与他犹豫的手指之间形成张力。",
+            "en_US": "Lin Feng's hand slowly reaches for the jade ring. Fingers hover above it for a second. Tension between the pulsing glow of the ring and his hesitating fingers."
+          },
+          "emotion": "犹豫、不可抗拒的吸引力",
+
+          "dialogue": null,
+
+          "props_in_shot": [
+            {
+              "prop_id": "PROP_DRAGON_JADE",
+              "state": "发光中——等待被触碰"
+            }
+          ],
+
+          "generated_prompts": {
+            "image": null,
+            "video": null,
+            "image_negative": null,
+            "video_negative": null,
+            "generated_at": null,
+            "generator_version": null
+          },
+
+          "transition_from": {"type": "cut", "duration_frames": 0},
+          "transition_to": {"type": "match_cut", "duration_frames": 12},
+
+          "audio": {
+            "music": null,
+            "sfx": [
+              {
+                "sfx_id": null,
+                "timing": "手指悬停——心跳声（低频、清晰）三下，渐快"
+              }
+            ],
+            "ambient": "无"
+          }
+        },
+        {
+          "shot_id": "EP01_SC02_SHOT_05",
+          "shot_number": 9,
+          "duration_seconds": 5.0,
+
+          "camera": {
+            "type": "medium_close",
+            "angle": "low_angle",
+            "lens": "50mm f/2.0",
+            "movement": "static",
+            "composition": "symmetrical"
+          },
+
+          "lighting": {
+            "preset_id": null,
+            "custom_override": {
+              "type": "practical",
+              "intensity": "low_key",
+              "color_temperature": 4000,
+              "direction": "bottom",
+              "hardness": "mixed"
+            }
+          },
+
+          "focus_character": "CHAR_LIN_FENG",
+
+          "action": {
+            "zh_CN": "他触碰了玉环。瞬间，金色的光芒从他的指尖爆发，但这不是暴力的爆炸——是一种温暖的、流淌的光芒。玉环自动滑上他的食指。金光如同有生命的藤蔓般缠绕上他的前臂，在他的皮肤上留下暂时发光的龙鳞纹路。林风的眼睛睁大，瞳孔中的金色与玉环的光芒同步闪烁。",
+            "en_US": "He touches the jade ring. Golden light bursts from his fingertips — not violent but warm, flowing. The ring slides onto his index finger by itself. Golden light climbs his forearm like living vines, leaving temporarily glowing dragon scale patterns on his skin. Lin Feng's eyes widen, gold in his pupils pulsing in sync with the ring's light."
+          },
+          "emotion": "震撼、觉醒、命运降临",
+
+          "dialogue": null,
+
+          "props_in_shot": [
+            {
+              "prop_id": "PROP_DRAGON_JADE",
+              "state": "完全激活——发出明亮的金色光芒"
+            }
+          ],
+
+          "generated_prompts": {
+            "image": null,
+            "video": null,
+            "image_negative": null,
+            "video_negative": null,
+            "generated_at": null,
+            "generator_version": null
+          },
+
+          "transition_from": {"type": "match_cut", "duration_frames": 12},
+          "transition_to": {"type": "fade_to_white", "duration_frames": 12},
+
+          "audio": {
+            "music": null,
+            "sfx": [
+              {
+                "sfx_id": null,
+                "timing": "触碰瞬间——钟鸣般的共振音，低频龙吟与高频泛音同时爆发，持续3秒后渐弱"
+              }
+            ],
+            "ambient": "金色光芒带来的低吟共鸣"
+          }
+        }
+      ]
+    },
+    {
+      "scene_id": "EP01_SC03",
+      "scene_number": 3,
+      "title": {
+        "zh_CN": "龙脉觉醒·序",
+        "en_US": "Dragon Vein Awakening — Prelude"
+      },
+
+      "location": {
+        "asset_id": "LOC_DRAGON_VEIN_CHAMBER",
+        "version": "1.0.0"
+      },
+
+      "time": {
+        "time_of_day": "night",
+        "weather": "clear",
+        "is_flashback": false,
+        "is_dream": true,
+        "narrative_time": "同一夜，林风触碰玉环后进入的异象/梦境"
+      },
+
+      "mood": {
+        "primary": "壮丽而震撼",
+        "secondary": "命运召唤",
+        "intensity": 10,
+        "color_grade": {
+          "primary": "#1A1A2E",
+          "secondary": "#B8860B",
+          "accent": "#FFD700",
+          "shadow": "#0A0A0A",
+          "highlight": "#FFF8DC"
+        }
+      },
+
+      "characters_in_scene": [
+        {
+          "character_id": "CHAR_LIN_FENG",
+          "costume_id": "COST_LIN_FENG_DEFAULT",
+          "status": "意识被拉入龙脉空间，身体仍在公寓"
+        }
+      ],
+
+      "shots": [
+        {
+          "shot_id": "EP01_SC03_SHOT_01",
+          "shot_number": 10,
+          "duration_seconds": 15.0,
+
+          "camera": {
+            "type": "extreme_wide",
+            "angle": "low_angle",
+            "lens": "14mm f/4.0",
+            "movement": "crane_up",
+            "composition": "symmetrical"
+          },
+
+          "lighting": {
+            "preset_id": "chamber_awakening",
+            "custom_override": null
+          },
+
+          "focus_character": "CHAR_LIN_FENG",
+
+          "action": {
+            "zh_CN": "史诗般的揭示镜头。林风发现自己站在龙脉密室的中央祭坛上。巨大的地下空间中，八根青铜龙柱环绕着他，地面上的铭文法阵被全部点亮，金色的光芒在铭文线条中奔涌。洞壁上的龙脉结晶同时脉动发光。空气中充满了漂浮的金色能量粒子，如同星空般壮丽。镜头从地面缓缓升起，展现整个密室的恢弘尺度——以及林风在其中是多么渺小。他低头看向自己右手食指上的玉环——它正在脉动着与整个密室相同频率的光芒。画外音（林风的声音，低语）：'这是什么地方……'。",
+            "en_US": "Epic reveal shot. Lin Feng finds himself standing on the central altar of the Dragon Vein Chamber. The vast underground space surrounds him: eight bronze dragon pillars, floor inscriptions blazing with golden light, dragon vein crystals pulsing on cave walls, golden energy particles filling the air like a galaxy of stars. Camera slowly rises, revealing the chamber's immense scale — and how small Lin Feng is within it. He looks down at the jade ring on his finger — it pulses at the same frequency as the entire chamber. Voice-over (Lin Feng, whispered): 'What is this place...'."
+          },
+          "emotion": "敬畏、渺小、被选中",
+
+          "dialogue": {
+            "character_id": "CHAR_LIN_FENG",
+            "text": {
+              "zh_CN": "这是什么地方……",
+              "en_US": "What is this place..."
+            },
+            "delivery": "低语，颤抖，充满敬畏",
+            "is_voiceover": true
+          },
+
+          "props_in_shot": [
+            {
+              "prop_id": "PROP_DRAGON_JADE",
+              "state": "完全激活——发出与密室同步的脉动金光"
+            }
+          ],
+
+          "generated_prompts": {
+            "image": null,
+            "video": null,
+            "image_negative": null,
+            "video_negative": null,
+            "generated_at": null,
+            "generator_version": null
+          },
+
+          "transition_from": {"type": "fade_in", "duration_frames": 24},
+          "transition_to": {"type": "fade_to_black", "duration_frames": 48},
+
+          "audio": {
+            "music": null,
+            "sfx": [],
+            "ambient": "龙脉密室的低频共鸣，能量水晶的嗡鸣，地下暗河的遥远水声，能量粒子漂浮的细微高频音"
+          }
+        }
+      ]
+    }
+  ]
+}

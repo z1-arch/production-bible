@@ -1,0 +1,110 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://production-bible.local/schemas/prop.schema.json",
+  "title": "道具定义",
+  "description": "重要道具资产——法宝、器物、载具、电子设备等",
+  "type": "object",
+
+  "properties": {
+    "asset_id": { "$ref": "common.schema.json#/definitions/assetId" },
+    "name": { "$ref": "common.schema.json#/definitions/localizedString" },
+    "version": { "$ref": "common.schema.json#/definitions/version" },
+
+    "category": {
+      "type": "string",
+      "enum": [
+        "artifact", "weapon", "talisman", "jewelry", "book",
+        "electronic", "vehicle", "furniture", "container",
+        "tool", "consumable", "symbolic", "everyday", "mystical_item"
+      ]
+    },
+
+    "rarity": {
+      "type": "string",
+      "enum": ["common", "uncommon", "rare", "epic", "legendary", "mythic", "unique"]
+    },
+
+    "appearance": {
+      "type": "object",
+      "properties": {
+        "size": { "type": "string", "description": "尺寸描述" },
+        "weight": { "type": "string", "description": "重量描述" },
+        "shape": { "type": "string" },
+        "material": { "type": "array", "items": { "type": "string" } },
+        "color": { "type": "string" },
+        "description": { "$ref": "common.schema.json#/definitions/localizedString" },
+        "distinctive_marks": { "type": "array", "items": { "type": "string" } }
+      },
+      "required": ["description"]
+    },
+
+    "lore": {
+      "type": "object",
+      "properties": {
+        "origin": { "$ref": "common.schema.json#/definitions/localizedString" },
+        "history": { "$ref": "common.schema.json#/definitions/localizedString" },
+        "significance": { "$ref": "common.schema.json#/definitions/localizedString" },
+        "previous_owners": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "character_id": { "$ref": "common.schema.json#/definitions/assetId" },
+              "period": { "type": "string" },
+              "relationship": { "type": "string" }
+            }
+          }
+        },
+        "mystical_properties": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "灵力属性/超自然特性"
+        }
+      },
+      "required": ["origin", "significance"]
+    },
+
+    "current_owner": {
+      "$ref": "common.schema.json#/definitions/assetId",
+      "description": "当前持有者角色ID"
+    },
+
+    "prompts": {
+      "type": "object",
+      "properties": {
+        "hero_shot": { "type": "string", "description": "展示提示词" },
+        "close_up": { "type": "string", "description": "特写提示词" },
+        "in_use": { "type": "string", "description": "使用中提示词" },
+        "animation": { "type": "string", "description": "动画/特效提示词" },
+        "negative": { "type": "string" }
+      },
+      "required": ["hero_shot", "close_up", "negative"]
+    },
+
+    "reference_images": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "path": { "type": "string", "format": "uri-reference" },
+          "type": { "type": "string", "enum": ["hero", "close_up", "detail", "reference", "in_hand", "in_use"] }
+        },
+        "required": ["path", "type"]
+      }
+    },
+
+    "tags": { "type": "array", "items": { "type": "string" } },
+
+    "metadata": {
+      "type": "object",
+      "properties": {
+        "created_at": { "type": "string", "format": "date-time" },
+        "updated_at": { "type": "string", "format": "date-time" },
+        "status": { "type": "string", "enum": ["draft", "review", "approved", "archived"] }
+      }
+    }
+  },
+
+  "required": ["asset_id", "name", "version", "category", "rarity", "appearance", "prompts", "tags"],
+  "additionalProperties": false
+}

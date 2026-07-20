@@ -1,0 +1,185 @@
+{
+  "$schema": "../schemas/character.schema.json",
+  "asset_id": "CHAR_SU_YAO",
+  "name": {
+    "zh_CN": "苏瑶",
+    "en_US": "Su Yao"
+  },
+  "version": "1.0.0",
+
+  "biography": {
+    "summary": {
+      "zh_CN": "外表22岁的神秘女子，龙脉守护者一族的最后传人，在上海隐匿数百年，成为林风修炼之路上的引路人与命运交织的伴侣。",
+      "en_US": "A mysterious woman appearing 22 years old, the last descendant of the Dragon Vein Guardian clan, hidden in Shanghai for centuries. She becomes Lin Feng's guide on the cultivation path and his destiny-entwined companion."
+    },
+    "full": {
+      "zh_CN": "苏瑶，外表定格在22岁的容颜，真实年龄已逾三百岁。她出身于上古龙脉守护者一族——苏氏，这个家族自明代起便隐居上海，以凡人之躯守护着地下龙脉的平衡。二十年前，龙脉守护者一族遭逢大劫，全族上下除苏瑶外无人生还。那一夜，她眼睁睁看着族人被一股来自地脉深处的黑暗力量吞噬，自己则凭借族中传承千年的古玉侥幸存活。从此，她独自隐匿在上海的繁华之下，守护着残存的龙脉封印，等待传说中的龙脉共鸣者出现。当林风的龙脉之力在外滩觉醒的那一刻，苏瑶感知到了三百年未有的强烈灵力波动。她以冷艳疏离的姿态接近林风，既是为了引导这位命中注定的共鸣者，也是在履行守护者一族最后的誓约。然而随着与林风相处的日子渐长，她尘封数百年的心开始融化——她在他身上看到了自己早已遗忘的人性温度。",
+      "en_US": "Su Yao, frozen at the appearance of 22 years old, has a true age exceeding three centuries. She hails from the ancient Dragon Vein Guardian clan — the Su family, who have lived in hiding in Shanghai since the Ming Dynasty, maintaining the balance of the underground Dragon Veins in mortal form. Twenty years ago, the Dragon Vein Guardian clan suffered a catastrophic disaster — every member except Su Yao perished in a single night. She watched helplessly as her clan was devoured by a dark force from deep within the earth veins, surviving only thanks to an ancestral jade passed down for a millennium. Since then, she has hidden alone beneath Shanghai's bustle, guarding the remaining Dragon Vein seals, waiting for the prophesied Dragon Vein Resonator to appear. The moment Lin Feng's Dragon Vein power awakened at the Bund, Su Yao sensed a spiritual energy fluctuation stronger than any in three hundred years. She approached Lin Feng with a cold and distant demeanor — both to guide this destined Resonator and to fulfill the Guardian clan's final oath. Yet as days with Lin Feng stretch on, her heart, frozen for centuries, begins to thaw — in him she sees the human warmth she herself had long forgotten."
+    },
+    "age": 22,
+    "gender": "female",
+    "occupation": {
+      "zh_CN": "古玩店'瑶光阁'店主 / 龙脉守护者",
+      "en_US": "Owner of 'Yaoguang Pavilion' Antique Shop / Dragon Vein Guardian"
+    },
+    "birthplace": {
+      "zh_CN": "上海（明代松江府）",
+      "en_US": "Shanghai (Songjiang Prefecture, Ming Dynasty)"
+    },
+    "motivation": {
+      "zh_CN": "完成守护者一族的使命，找到族人覆灭的真相，保护龙脉共鸣者林风，并在漫长孤寂后重新找回活着的意义。",
+      "en_US": "To fulfill the Guardian clan's mission, uncover the truth behind her clan's annihilation, protect the Dragon Vein Resonator Lin Feng, and after centuries of solitude, rediscover the meaning of being alive."
+    },
+    "arc": {
+      "zh_CN": "第一阶段（冰封期）：以神秘导师身份出现，刻意保持距离，内心只有使命。第二阶段（融化期）：在与林风的并肩战斗中逐渐放下心防，开始展现脆弱的一面，过去三百年的孤独与创伤浮出水面。第三阶段（重生期）：与林风共同面对最终威胁，不再只是守护者，而是以'苏瑶'这个人的身份选择自己的命运。",
+      "en_US": "Phase 1 (Frozen): Appears as a mysterious mentor, deliberately maintaining distance, driven solely by duty. Phase 2 (Thawing): Gradually lets down her guard through battles alongside Lin Feng, revealing her vulnerable side as three centuries of loneliness and trauma surface. Phase 3 (Rebirth): Faces the final threat together with Lin Feng, no longer just a Guardian but choosing her own destiny as the person 'Su Yao'."
+    },
+    "secrets": [
+      "她体内封印着龙脉守护者一族覆灭当晚的完整记忆，但被自己的灵力封锁，只有特定条件才能解开",
+      "她的古玉不仅是护身法宝，更是开启龙脉核心封印的最后一把钥匙",
+      "林风父母的失踪与她的族人覆灭，背后是同一个黑暗势力",
+      "她已经三百年没有流过眼泪——不是因为不悲伤，而是龙脉守护者的古咒封住了她的眼泪",
+      "她曾在清朝末年爱过一个凡人，那人因卷入修真世界的纷争而死，从此她发誓不再对凡人有感情"
+    ]
+  },
+
+  "appearance": {
+    "height_cm": 168,
+    "build": "petite",
+    "skin": {
+      "tone": "瓷器般冷白色，光滑细腻，几乎看不到毛孔和瑕疵",
+      "features": ["左手腕内侧有一枚古篆体的\"瑶\"字印记，只有灵力流转时显现淡金色光泽", "脖颈后方有极淡的族纹图腾，日常被长发遮盖"]
+    },
+    "face": {
+      "shape": "heart",
+      "description": {
+        "zh_CN": "标准的瓜子脸，精致如工笔画。额头饱满圆润，颧骨高而不阔，下巴尖削。三庭五眼比例近乎完美，如同一幅宋代仕女图走入现代。五官清冷而富有古典韵味，在都市霓虹下形成独特的时空错位感。",
+        "en_US": "Classic heart-shaped face, delicate as a meticulous brush painting. Full rounded forehead, high but not wide cheekbones, pointed chin. Nearly perfect facial proportions akin to a Song Dynasty beauty painting brought to life in the modern age. Features are cool and classically elegant, creating a unique temporal dissonance under the city's neon lights."
+      },
+      "eyes": "琥珀色眼瞳，虹膜在光线下呈现从金色到深褐的渐变层次，如同封存了千年的蜜蜡。眼角微微上挑，眼型为丹凤眼，睫毛浓密纤长。日常眼神清冷疏离，战斗时会泛起琥珀色微光",
+      "eyebrows": "远山眉，细长而微微弯曲，尾部自然淡去，不画而黛",
+      "nose": "鼻梁高挺且极细，鼻头精致小巧，侧面线条如刀削",
+      "lips": "唇形小巧饱满，天然浅樱色，上唇略薄于下唇，自然时双唇轻抿",
+      "jawline": "尖削流畅，下颌骨纤细，下巴精致如锥",
+      "distinguishing_features": ["琥珀色瞳孔——暗示非纯人类血统", "左手腕古篆体灵纹印记", "不老的容颜——三百余年未变的22岁面容", "耳垂上有一颗极小的朱砂痣，需近距离才能发现"]
+    },
+    "hair": {
+      "color": "乌黑如墨，光照下泛冷蓝光泽",
+      "style": "日常扎低马尾，用一根简单的檀木簪固定，额前留少许碎发修饰脸型。战斗或灵力运用时，长发会披散开来，随灵力波动而飘舞",
+      "length": "very_long",
+      "texture": "straight",
+      "description": {
+        "zh_CN": "乌黑及腰长发，发质极好如丝绸，顺直而有自然垂坠感。日常以低马尾示人，简约利落；关键时刻披散如瀑，三千青丝中蕴藏灵力。",
+        "en_US": "Raven-black hair reaching to the waist, silky texture with natural weight and drape. Usually worn in a low ponytail for a clean, practical look; released in critical moments into a cascading waterfall of black silk, spiritual energy woven through every strand."
+      }
+    },
+    "expressions": {
+      "neutral": "面若冰霜，眼神冷淡疏离，嘴唇轻抿，整体给人不可亲近的距离感",
+      "happy": "极少出现，但一旦笑起来，眼角会微微弯起，琥珀色的眼瞳泛起暖光，冰霜消融成一汪春水",
+      "angry": "双眼微眯，琥珀瞳孔中冷光如刀，周身灵压外放，发丝无风自动，整个人如同一柄出鞘的古剑",
+      "sad": "眉头微蹙，眼神变得空洞而遥远，仿佛透过眼前之物看向三百年前的往事。嘴唇轻抿但微微颤抖",
+      "surprised": "眼睛微睁，琥珀瞳色变浅，嘴唇微启——这种表情极为罕见，因为三百年的阅历让她几乎不会被任何事震惊",
+      "fearful": "瞳孔急剧收缩，琥珀色变淡近乎透明，面色苍白如纸——这种表情只会在触及族人覆灭的记忆时出现",
+      "determined": "目光如炬，眉宇间凝聚三百年的意志，琥珀瞳色最为浓郁深沉。长发披散，古玉泛起光芒",
+      "mysterious": "半张脸隐在暗处，琥珀眼瞳在阴影中微微发光，唇角若有若无的上扬，整张脸介于人性和神性之间"
+    }
+  },
+
+  "outfits": [
+    {
+      "costume_id": "COST_SU_YAO_DEFAULT",
+      "is_default": true,
+      "context": "日常——古玩店工作、城市出行、日常接触"
+    },
+    {
+      "costume_id": "COST_SU_YAO_COMBAT",
+      "is_default": false,
+      "context": "战斗——灵力对抗、守护者姿态、龙脉共鸣"
+    },
+    {
+      "costume_id": "COST_SU_YAO_CEREMONIAL",
+      "is_default": false,
+      "context": "正式——守护者仪式、族中祭祀、重要场合"
+    }
+  ],
+
+  "voice": {
+    "gender": "female",
+    "age_range": "young_adult",
+    "tone": "clear",
+    "pitch": "medium_high",
+    "pace": "slow",
+    "accent": "标准普通话，咬字清晰优雅，尾音略长，带有古典韵味但不过于文言。偶尔在不经意间使用一两句古汉语措辞。",
+    "reference_audio": "",
+    "tts_config": {
+      "provider": "",
+      "voice_id": "",
+      "settings": {}
+    }
+  },
+
+  "relationships": [
+    {
+      "target_character_id": "CHAR_LIN_FENG",
+      "type": "ally",
+      "description": {
+        "zh_CN": "命运将林风带到她面前。起初她视林风为守护者使命的终点——那个预言中的龙脉共鸣者。但随着时间推移，林风的纯真、坚韧与超出预期的成长，让她在三百年后第一次感受到了同伴的温暖。她在他身上看到了守护者一族丢失已久的东西——对未知未来的无畏与希望。",
+        "en_US": "Destiny brought Lin Feng before her. Initially she saw him as the endpoint of her Guardian mission — the prophesied Dragon Vein Resonator. But as time passed, Lin Feng's innocence, resilience, and growth beyond all expectations made her feel, for the first time in three centuries, the warmth of companionship. In him she saw what the Guardian clan had long lost — fearlessness and hope for an unknown future."
+      },
+      "dynamics": "初期是神秘的冷艳导师与懵懂学徒的关系。随着共同战斗和彼此了解的加深，两人之间产生了超越师徒和伙伴的情愫。苏瑶在林风面前逐渐卸下伪装，展现出被封存三百年的柔软内心。她教会林风修真的力量，林风则教会她重新做回一个有温度的人。"
+    }
+  ],
+
+  "prompts": {
+    "image_positive": "Cinematic portrait of a mysterious young Chinese woman appearing 22 years old, timeless classical beauty, East Asian with porcelain-white cool-toned skin so smooth it appears luminous and almost translucent. Heart-shaped face with the precision of a Song Dynasty ink painting — full rounded forehead, high elegant cheekbones, sharp delicate chin. Amber-colored eyes are the focal point: warm golden-brown iris with layered gradation from honey gold to deep amber, like ancient petrified honey sealed for millennia, upturned at outer corners in the classic phoenix-eye shape, framed by long dense dark lashes. The amber eyes emit a faint supernatural glow in shadow. Slim distant-mountain eyebrows, fine and naturally arched, tapering softly at the ends. High delicate nose bridge, refined petite nose tip, sculpted profile. Small full lips in natural pale cherry, upper lip slightly thinner than lower, gently pressed together. Raven-black straight hair flowing past the waist, silken and lustrous with cool blue undertones when light catches it, styled in a low ponytail secured with a simple sandalwood hairpin, a few loose strands framing the face. A tiny vermilion beauty mark on the left earlobe, visible only up close. Wearing a minimalist high-end modern outfit: camel beige double-breasted trench coat, black cashmere turtleneck sweater underneath, wide-leg tailored black trousers, black leather ankle boots with a subtle block heel. A piece of ancient jade hangs from a thin red cord at her waist. Standing in a softly lit antique shop interior, wooden shelves filled with ancient ceramics and scrolls behind her, warm tungsten light casting gentle shadows, dust motes floating in a shaft of afternoon light from a latticed window. Contrast between ancient artifacts and her modern refined elegance. Cinematic lighting: soft Rembrandt key light illuminating two-thirds of her face, amber eyes catching golden highlights, subtle rim light from the window creating a halo effect on her dark hair. Shot on Arri Alexa LF, 85mm lens at f/1.8, extremely shallow depth of field, anamorphic 2.39:1. Photorealistic, fine film grain, muted warm color palette with teal and amber tones. Expression is cold and distant, a mask of indifference shaped by three centuries of solitude — yet a flicker of unspoken gentleness hides behind the amber eyes.",
+    "image_negative": "anime, manga, cartoon, 3D render, CGI, illustration, drawing, painting, sketch, stylized, cel-shaded, video game character, chibi, deformed, asymmetrical face, bad anatomy, extra limbs, fused fingers, too many fingers, watermark, text, logo, signature, low resolution, blurry, overexposed, oversaturated, plastic skin, doll-like, unrealistic proportions, western features on Asian face, double nose bridge, double chin, disfigured, ugly, cropped head, out of frame, modern hairstyle, short hair, dyed hair, heavy makeup, red lips, unnatural eye color other than amber",
+    "character_sheet_prompt": "Professional character design sheet, photorealistic style, cinematic quality. A young Chinese woman appearing 22 years old, 168cm, petite elegant build, heart-shaped face, raven-black waist-length straight hair, amber-colored phoenix eyes. Three-quarter front view, full profile view, and three-quarter back view in clean neutral pose. Standing against a neutral dark gray photography backdrop. Even studio lighting, no harsh shadows. Wearing fitted black turtleneck and neutral pants for body reference. Arri Alexa LF, 50mm lens, high detail, film grain, 8K resolution, professional color chart visible in corner. Ancient sandalwood hairpin visible in low ponytail. Amber eyes must be clearly visible and distinct from dark brown.",
+    "expression_sheet_prompt": "Cinematic expression sheet, photorealistic, same young Chinese woman with amber eyes and waist-length black hair. Grid of 6 expressions against a neutral mid-gray background: neutral cold distant mask, rare warm gentle smile with eyes softening to honey gold, fierce angry glare with amber eyes glowing like molten gold, quiet sorrow with distant gaze as if seeing centuries past, determined focused expression with eyes burning intense amber, and mysterious half-shadowed face with knowing slight smile. Consistent lighting across all frames: Rembrandt lighting pattern, soft key with warm tones to highlight the amber eye color, subtle fill. 85mm lens, Arri Alexa LF, consistent framing from chest up, film grain, professional color grading. The amber eye color must remain consistent and distinct across all expressions."
+  },
+
+  "reference_images": [
+    {
+      "path": "assets/characters/su_yao/portrait_v1.png",
+      "type": "portrait",
+      "description": "苏瑶正面肖像参考图——冷艳中性表情，日常装"
+    },
+    {
+      "path": "assets/characters/su_yao/full_body_v1.png",
+      "type": "full_body",
+      "description": "苏瑶全身造型参考图——日常装，古玩店背景"
+    },
+    {
+      "path": "assets/characters/su_yao/character_sheet_v1.png",
+      "type": "character_sheet",
+      "description": "苏瑶角色设定图——三视图，中性pose"
+    },
+    {
+      "path": "assets/characters/su_yao/expression_sheet_v1.png",
+      "type": "expression_sheet",
+      "description": "苏瑶表情集——六种核心表情，突出琥珀眼瞳"
+    },
+    {
+      "path": "assets/characters/su_yao/action_v1.png",
+      "type": "action_pose",
+      "description": "苏瑶战斗姿态——长发披散，古玉发光，守护者姿态"
+    }
+  ],
+
+  "tags": [
+    "女主角",
+    "女主",
+    "修士",
+    "龙脉守护者",
+    "非纯人类",
+    "不老",
+    "古风现代融合",
+    "神秘导师"
+  ],
+
+  "metadata": {
+    "created_at": "2026-07-15T00:00:00+08:00",
+    "updated_at": "2026-07-15T00:00:00+08:00",
+    "author": "Production Bible Team",
+    "status": "draft"
+  }
+}

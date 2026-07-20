@@ -1,0 +1,186 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://production-bible.local/schemas/common.schema.json",
+  "title": "通用定义",
+  "description": "所有资产共用的类型定义、ID格式、引用格式、版本格式",
+
+  "definitions": {
+    "assetId": {
+      "type": "string",
+      "pattern": "^(CHAR|COST|LOC|PROP|EP|AUD|MUS|SFX)_[A-Z0-9_]+$",
+      "description": "资产唯一标识符，格式：类型前缀_名称，如 CHAR_LIN_FENG"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$",
+      "description": "语义化版本号，如 1.0.0"
+    },
+    "reference": {
+      "type": "object",
+      "properties": {
+        "asset_id": { "$ref": "#/definitions/assetId" },
+        "version": { "$ref": "#/definitions/version" }
+      },
+      "required": ["asset_id"]
+    },
+    "localizedString": {
+      "type": "object",
+      "properties": {
+        "zh_CN": { "type": "string", "description": "简体中文" },
+        "en_US": { "type": "string", "description": "英语" }
+      },
+      "required": ["zh_CN"]
+    },
+    "colorPalette": {
+      "type": "object",
+      "properties": {
+        "primary": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+        "secondary": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+        "accent": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+        "shadow": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+        "highlight": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" }
+      },
+      "required": ["primary"]
+    },
+    "promptTemplate": {
+      "type": "object",
+      "properties": {
+        "positive": { "type": "string", "description": "正向提示词模板" },
+        "negative": { "type": "string", "description": "反向提示词模板" },
+        "variables": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": { "type": "string" },
+              "source": { "type": "string", "description": "数据来源路径，如 character.appearance.face" },
+              "default": { "type": "string" }
+            },
+            "required": ["name", "source"]
+          }
+        }
+      },
+      "required": ["positive"]
+    },
+    "cameraShot": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "extreme_wide", "wide", "full", "medium_wide", "medium",
+            "medium_close", "close_up", "extreme_close", "insert",
+            "two_shot", "three_shot", "over_shoulder", "pov",
+            "dutch_angle", "aerial", "drone"
+          ]
+        },
+        "angle": {
+          "type": "string",
+          "enum": ["eye_level", "low_angle", "high_angle", "birds_eye", "worms_eye", "dutch"]
+        },
+        "lens": {
+          "type": "string",
+          "pattern": "^(12|14|18|21|24|28|35|50|85|105|135|200|300|400)mm(\\s+f/[0-9.]+)?$",
+          "description": "镜头焦距，如 50mm f/1.4"
+        },
+        "movement": {
+          "type": "string",
+          "enum": [
+            "static", "pan_left", "pan_right", "tilt_up", "tilt_down",
+            "dolly_in", "dolly_out", "track_left", "track_right",
+            "crane_up", "crane_down", "handheld", "steadicam",
+            "zoom_in", "zoom_out", "rack_focus"
+          ]
+        },
+        "composition": {
+          "type": "string",
+          "enum": [
+            "rule_of_thirds", "centered", "symmetrical", "leading_lines",
+            "frame_within_frame", "negative_space", "golden_ratio",
+            "diagonal", "triangular", "dynamic"
+          ]
+        },
+        "duration_seconds": { "type": "number", "minimum": 0.5, "maximum": 300 }
+      },
+      "required": ["type", "lens"]
+    },
+    "lightingSetup": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "three_point", "rembrandt", "split", "butterfly",
+            "loop", "broad", "short", "silhouette", "rim",
+            "natural", "practical", "neon", "candlelight", "chiaroscuro"
+          ]
+        },
+        "intensity": {
+          "type": "string",
+          "enum": ["low_key", "high_key", "medium_key", "available_light"]
+        },
+        "color_temperature": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 20000,
+          "description": "色温，单位开尔文"
+        },
+        "direction": {
+          "type": "string",
+          "enum": ["front", "side", "back", "top", "bottom", "three_quarter"]
+        },
+        "hardness": {
+          "type": "string",
+          "enum": ["hard", "soft", "diffused", "mixed"]
+        }
+      },
+      "required": ["type", "intensity"]
+    },
+    "moodDescriptor": {
+      "type": "object",
+      "properties": {
+        "primary": { "type": "string" },
+        "secondary": { "type": "string" },
+        "intensity": { "type": "integer", "minimum": 0, "maximum": 10 },
+        "color_grade": { "$ref": "#/definitions/colorPalette" }
+      },
+      "required": ["primary"]
+    },
+    "transition": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "cut", "fade_in", "fade_out", "fade_to_black", "fade_to_white",
+            "dissolve", "wipe_left", "wipe_right", "wipe_up", "wipe_down",
+            "match_cut", "smash_cut", "j_cut", "l_cut", "iris"
+          ]
+        },
+        "duration_frames": { "type": "integer", "minimum": 1, "maximum": 120 }
+      },
+      "required": ["type"]
+    },
+    "voiceProfile": {
+      "type": "object",
+      "properties": {
+        "gender": { "type": "string", "enum": ["male", "female", "neutral"] },
+        "age_range": { "type": "string", "pattern": "^(child|teen|young_adult|adult|middle_aged|elder)$" },
+        "tone": { "type": "string", "enum": ["deep", "warm", "bright", "raspy", "clear", "soft", "authoritative", "gentle"] },
+        "pitch": { "type": "string", "enum": ["very_low", "low", "medium_low", "medium", "medium_high", "high", "very_high"] },
+        "pace": { "type": "string", "enum": ["very_slow", "slow", "moderate", "fast", "very_fast"] },
+        "accent": { "type": "string", "description": "口音/方言" },
+        "reference_audio": { "type": "string", "format": "uri-reference" },
+        "tts_config": {
+          "type": "object",
+          "properties": {
+            "provider": { "type": "string" },
+            "voice_id": { "type": "string" },
+            "settings": { "type": "object" }
+          }
+        }
+      },
+      "required": ["gender", "tone", "pitch"]
+    }
+  }
+}
